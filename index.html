@@ -128,6 +128,8 @@ button{font-family:inherit;cursor:pointer;color:inherit}
 .newi{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}.newi span{background:#fff3bf;border:2px solid #2b2140;border-radius:12px;padding:3px 10px;font-weight:900}
 .fc{position:relative;height:210px}.fc .spinc{position:absolute;left:50%;top:0;width:200px;height:200px;margin-left:-100px}.fc .hh2{position:absolute;left:50%;bottom:0;width:160px;transform:translateX(-50%)}
 .xpg{color:#7c3aed;font-weight:900}
+
+.pt h3{margin:16px 0 4px}.pt textarea{width:100%;font-size:12px;border:2px solid #2b2140;border-radius:12px;padding:8px;font-family:monospace}
 </style></head><body><div id="app"></div><script>
 /* ===== 原創角色（漫畫風 SVG） ===== */
 const INK='#2b2140';
@@ -835,7 +837,15 @@ function parent_(){app().innerHTML=`<div class="top"><button class="go w sm" onc
  <p><b>陪孩子玩的時候</b>：可以請孩子先說出「我打算怎麼算」，再按答案。答錯時問「你剛剛是怎麼想的？」比直接說答案更有效。</p>
  <p>累計答題：${S.tot} 題，答對 ${S.ok} 題。</p>
  <p class="small">共八話，對應康軒六上：第 1～2 話是第 6 單元（圓周長、扇形周長），第 3～5 話是第 7 單元（圓面積、扇形面積、塗色面積、繩子範圍），第 6～8 話是第 8 單元（速率）。</p>
- <button class="go w sm" onclick="if(confirm('確定要清除進度嗎？')){localStorage.removeItem(KEY);location.reload()}">清除進度</button></div>`;}
+ <h3>備份進度</h3><p class="small">換手機、換平板，或清除瀏覽器資料之前，先把備份碼複製起來存好（例如貼到記事本或傳給自己）。等級、造型、星星都會一起保存。</p>
+ <textarea id="bk" readonly rows="3">${bkCode()}</textarea>
+ <div class="nav"><button class="go sm" onclick="copyBk()">一鍵複製備份碼</button></div><p id="bkmsg" class="good"></p>
+ <h3>還原進度</h3><textarea id="rs" rows="3" placeholder="把 STAR6- 開頭的備份碼貼在這裡"></textarea>
+ <div class="nav"><button class="go w sm" onclick="restoreBk()">還原</button></div><p id="rsmsg"></p>
+ <h3>重新開始</h3><button class="go w sm" onclick="if(confirm('確定要清除進度嗎？等級和造型都會不見。')){localStorage.removeItem(KEY);location.reload()}">清除進度</button></div>`;}
+function bkCode(){return 'STAR6-'+btoa(unescape(encodeURIComponent(JSON.stringify(S))));}
+function copyBk(){const t=$('#bk');const done=()=>{$('#bkmsg').textContent='已經複製好了！記得貼到安全的地方存起來。'};try{navigator.clipboard.writeText(t.value).then(done,()=>{t.select();document.execCommand('copy');done()})}catch(e){t.select();document.execCommand('copy');done()}}
+function restoreBk(){const v=$('#rs').value.trim();const m=$('#rsmsg');try{if(!v.startsWith('STAR6-'))throw 0;const o=JSON.parse(decodeURIComponent(escape(atob(v.slice(6)))));if(typeof o!=='object'||!o)throw 0;S=Object.assign({wel:true,done:{},stars:{},cards:{},ok:0,tot:0,xp:0,look:{hair:'lav',outfit:'trainee',circle:'basic'}},o);save();m.className='good';m.textContent='還原成功！等級 Lv.'+(lvOf(S.xp)+1)+'，已完成 '+Object.keys(S.done).length+' 話。';}catch(e){m.className='bad';m.textContent='備份碼不正確，請確認有完整貼上（STAR6- 開頭）。'}}
 home();
 
 </script></body></html>
