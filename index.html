@@ -7,7 +7,7 @@ body{font-family:"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;co
 #app{max-width:560px;margin:0 auto;padding:12px 12px 40px}
 svg{display:block;width:100%;height:100%}
 button{font-family:inherit;cursor:pointer;color:inherit}
-.go{background:linear-gradient(#ffe36e,#ffc93c);border:3px solid #2b2140;border-radius:18px;padding:10px 22px;font-size:18px;font-weight:900;box-shadow:0 4px 0 #2b2140}
+.go{color:#2b2140;background:linear-gradient(#ffe36e,#ffc93c);border:3px solid #2b2140;border-radius:18px;padding:10px 22px;font-size:18px;font-weight:900;box-shadow:0 4px 0 #2b2140}
 .go:active{transform:translateY(3px);box-shadow:0 1px 0 #2b2140}
 .go.w{background:#fff}.go.sm{font-size:14px;padding:6px 12px;border-radius:12px;box-shadow:0 3px 0 #2b2140}
 .go.big{font-size:22px;padding:14px 36px;display:block;margin:16px auto 0}
@@ -77,7 +77,7 @@ button{font-family:inherit;cursor:pointer;color:inherit}
 .sp-f{display:flex;align-items:center;gap:8px;margin-top:8px}.sp-f svg{width:70px;height:66px;flex:none}.sp-f p{margin:0;font-weight:800;color:#138a48}
 /* 任務 */
 .mhead{display:flex;align-items:flex-end;gap:6px;margin-bottom:8px}.mav{width:84px;height:96px;flex:none;overflow:hidden}
-.mb{background:#fff;border:3px solid #2b2140;border-radius:18px 18px 18px 4px;padding:8px 12px;font-weight:800;line-height:1.5}
+.mb{background:#fff;border:3px solid #2b2140;border-radius:18px 18px 18px 4px;padding:8px 12px;font-weight:800;line-height:1.6;font-size:16px}.mb em{display:block;font-style:normal;font-size:12px;color:#7c3aed}.mhead{align-items:flex-start}.hs{margin:4px 0}.hs small{color:#4a5a7a;font-size:13px}
 .mt{display:inline-block;background:#ff5c8a;color:#fff;font-weight:900;border-radius:10px;padding:0 10px}
 .qq{font-size:19px;line-height:1.6;margin:8px 0}
 .qpic{max-width:300px;margin:0 auto}
@@ -92,8 +92,42 @@ button{font-family:inherit;cursor:pointer;color:inherit}
 /* 完成 */
 .fin{background:#fff;border:3px solid #2b2140;border-radius:24px;padding:16px;text-align:center}
 .bigst span{font-size:48px;color:#e0d8ee}.bigst span.on{color:#ffc93c;text-shadow:0 2px 0 #2b2140}
-.fc{width:170px;margin:0 auto}.small{font-size:14px;color:#6b5b8a}
+.small{font-size:14px;color:#6b5b8a}
 .pt p{font-size:15px}
+.ch-g{width:40%;bottom:6px}
+
+.gopts{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.gob{flex:1;min-width:72px;border:3px solid #2b2140;border-radius:14px;background:#fff;padding:8px 6px;font-weight:900;font-size:15px}
+.gob.dn{background:#efe9ff}.gob.on{background:#ffe36e}
+.gview{background:#fffaf0;border:2px dashed #c9b7ff;border-radius:14px;padding:8px;min-height:120px}
+.gpic{max-width:340px;margin:0 auto}.gnote{margin:6px 0 0;line-height:1.7;font-weight:700}.gnote b{color:#7c3aed}.center2{text-align:center;color:#8a7aa8;font-weight:800;margin:40px 0}
+.spell.sm{margin-bottom:16px}.spell.sm li{font-size:16px}
+
+/* 等級、更衣室 */
+.lvbar{display:flex;align-items:center;gap:6px;flex-wrap:wrap;background:#fff;border:3px solid #2b2140;border-radius:16px;padding:6px 10px;color:#2b2140;margin:4px 0}
+.lvbar b{background:#7c3aed;color:#fff;border-radius:10px;padding:0 8px}.lvbar span{font-weight:900}
+.lvbar .xpb{flex:1;min-width:90px;height:10px;background:#efe9ff;border-radius:6px;overflow:hidden}.lvbar .xpb i{display:block;height:100%;background:linear-gradient(90deg,#ffd84d,#ff5c8a)}
+.lvbar small{font-weight:800;color:#6b5b8a}
+.hero .hh{position:relative;width:120px;height:150px}.hero .hh .spinc{position:absolute;left:-6px;top:6px;width:132px;height:132px}.hero .hh2{position:absolute;inset:0}
+.wardb{margin:4px 0}
+.spinc{animation:spin 18s linear infinite}
+.stagev{position:relative;height:280px;margin:8px auto;max-width:300px}.stagev .spinc{position:absolute;inset:10px 0 auto 0;width:100%;height:260px}.stagev .sv2{position:absolute;left:50%;bottom:0;width:210px;transform:translateX(-50%)}
+.wtabs{display:flex;gap:6px;margin:8px 0}.wtabs button{flex:1;border:3px solid #2b2140;border-radius:14px;background:#fff;font-weight:900;font-size:16px;padding:8px}.wtabs button.on{background:#ffe36e}
+.witems{display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:8px}
+.wi{background:#fff;border:3px solid #2b2140;border-radius:16px;padding:6px;display:flex;flex-direction:column;align-items:center;gap:2px}
+.wi svg{width:64px;height:64px}.wi b{font-size:13px}.wi small{font-size:11px;font-weight:800;color:#7c3aed}
+.wi.on{background:#fff3bf;box-shadow:0 0 0 3px #ffd84d}.wi.lk{background:#e6e0f2;opacity:.75}.wi.lk small{color:#8a7aa8}
+.hsw,.osw{display:block;width:56px;height:56px;border-radius:50%;border:3px solid #2b2140;margin:4px;position:relative}
+.osw{border-radius:14px}.osw em{position:absolute;left:50%;top:6px;width:18px;height:18px;transform:translateX(-50%) rotate(45deg);border:2px solid #2b2140}
+.wi.lk .hsw,.wi.lk .osw,.wi.lk svg{filter:grayscale(1) brightness(1.2)}
+.toast{position:fixed;left:50%;top:18px;transform:translateX(-50%);background:#2b2140;color:#ffd84d;font-weight:900;padding:8px 18px;border-radius:20px;z-index:99;animation:tst 1.5s forwards;pointer-events:none}
+@keyframes tst{0%{opacity:0;transform:translate(-50%,-10px)}15%,80%{opacity:1;transform:translate(-50%,0)}100%{opacity:0}}
+.ov{position:fixed;inset:0;background:rgba(30,20,50,.6);display:flex;align-items:center;justify-content:center;padding:16px;z-index:90;overflow-y:auto}
+.lvbox{background:#fff;border:4px solid #2b2140;border-radius:26px;padding:16px;text-align:center;max-width:380px;width:100%;box-shadow:0 0 0 6px #ffd84d;animation:pin .4s}
+.lvh{color:#ff5c8a;font-weight:900;letter-spacing:4px}.lvbig{font-size:46px;font-weight:900;color:#7c3aed;line-height:1}.lvbox h2{margin:2px 0}
+.lvav{position:relative;height:200px;max-width:220px;margin:0 auto}.lvc{position:absolute;inset:0;width:100%;height:190px;animation:spin 10s linear infinite}.lvh2{position:absolute;left:50%;bottom:0;width:150px;transform:translateX(-50%)}
+.newi{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}.newi span{background:#fff3bf;border:2px solid #2b2140;border-radius:12px;padding:3px 10px;font-weight:900}
+.fc{position:relative;height:210px}.fc .spinc{position:absolute;left:50%;top:0;width:200px;height:200px;margin-left:-100px}.fc .hh2{position:absolute;left:50%;bottom:0;width:160px;transform:translateX(-50%)}
+.xpg{color:#7c3aed;font-weight:900}
 </style></head><body><div id="app"></div><script>
 /* ===== 原創角色（漫畫風 SVG） ===== */
 const INK='#2b2140';
@@ -105,7 +139,7 @@ function eyes(x1,x2,y,iris,expr,s=1){
  if(expr==='calm')return [x1,x2].map(x=>`<path d="M${x-12} ${y-3}q12 -5 24 0" fill="none" stroke="${INK}" stroke-width="3.2"/><path d="M${x-11} ${y-2}q11 -2 22 0 v8q-11 7 -22 0z" fill="${iris}"/><ellipse cx="${x}" cy="${y+3}" rx="5" ry="4.4" fill="${INK}" opacity=".75"/><circle cx="${x+4}" cy="${y}" r="2.2" fill="#fff"/>`).join('');
  const ry=expr==='surprise'?17:15,rx=expr==='surprise'?12:12;
  return `<defs><linearGradient id="${k}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${INK}"/><stop offset=".5" stop-color="${iris}"/><stop offset="1" stop-color="#fff" stop-opacity=".95"/></linearGradient></defs>`+[x1,x2].map((x,i)=>`<path d="M${x-10} ${y-ry-9}q10 -${expr==='surprise'?7:4} 20 0" fill="none" stroke="${INK}" stroke-width="2" opacity=".7"/><ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#fff"/><ellipse cx="${x}" cy="${y+1.5}" rx="${rx-1.5}" ry="${ry-1.5}" fill="url(#${k})"/><ellipse cx="${x}" cy="${y+3}" rx="4.5" ry="6" fill="${INK}" opacity=".75"/><circle cx="${x+4}" cy="${y-5}" r="4.4" fill="#fff"/><circle cx="${x-4.5}" cy="${y+7}" r="2" fill="#fff"/><path d="M${x-rx-1} ${y-ry+5}q${rx+1} -10 ${2*rx+2} -1" fill="none" stroke="${INK}" stroke-width="4"/><path d="M${i?x+rx:x-rx} ${y-ry+5}l${i?4:-4} -3" stroke="${INK}" stroke-width="3"/>`).join('')
-  +(expr==='think'?`<path d="M${x1-12} ${y-ry-6}l20 4M${x2+12} ${y-ry-6}l-20 4" stroke="${INK}" stroke-width="2.6"/>`:'')
+  +(expr==='think'?`<path d="M${x1-10} ${y-ry-6}q10 -6 20 -2M${x2+10} ${y-ry-10}q-10 -4 -20 0" fill="none" stroke="${INK}" stroke-width="2.6"/>`:'')
   +(expr==='worry'?`<path d="M${x1-12} ${y-ry-2}l20 -5M${x2+12} ${y-ry-2}l-20 -5" stroke="${INK}" stroke-width="2.6"/>`:'');
 }
 function mouth(x,y,expr){
@@ -119,26 +153,66 @@ function mouth(x,y,expr){
   cool:`<path d="M${x-6} ${y}q7 3 10 -2" fill="none" stroke="${INK}" stroke-width="2.4"/>`}[expr]||'';
 }
 /* 星夏：主角，練習生 */
+/* ===== 星夏的造型（更衣室） ===== */
+const HAIRS={lav:{n:'星光紫',c:'#d9b3ff',d:'#b98fe6',t:'#c9a2f2'},pink:{n:'草莓粉',c:'#ffb3d1',d:'#f07aa8',t:'#ff9cc4'},mint:{n:'薄荷綠',c:'#a8ecd0',d:'#5cc79e',t:'#86dcb9'},gold:{n:'蜂蜜金',c:'#ffe08a',d:'#e8b84a',t:'#f5cd66'},sky:{n:'天空藍',c:'#a9d8ff',d:'#5aa8e8',t:'#86c4f5'},silver:{n:'月光銀',c:'#eef0fa',d:'#b9bfd8',t:'#d9ddf0'}};
+const OUTFITS={
+ trainee:{n:'練習生制服',jk:'#c9b6f2',sh:'#fff',rb:'#ff8fb8',deco:'star'},
+ stage:{n:'星光舞台裝',jk:'#ff8fb8',sh:'#fff6d6',rb:'#ffd84d',deco:'star',spark:1},
+ sakura:{n:'櫻花偶像服',jk:'#ffd0e2',sh:'#fff',rb:'#ff6f9f',deco:'flower'},
+ sailor:{n:'海洋水手服',jk:'#5aa8e8',sh:'#fff',rb:'#e8344f',deco:'bow',sailor:1},
+ mage:{n:'夜空魔導袍',jk:'#3a3f8c',sh:'#e9e4ff',rb:'#ffd84d',deco:'moon',cape:'#26285e'},
+ meteor:{n:'流星團聯名裝',jk:'#2a2338',sh:'#f4f4f8',rb:'#e6304f',deco:'star2',spark:1},
+ queen:{n:'黃金女王裝',jk:'#ffd84d',sh:'#fff',rb:'#e8590c',deco:'crown',cape:'#c0392b'},
+ rainbow:{n:'彩虹終極舞台裝',jk:'url(#rbw)',sh:'#fff',rb:'#ff5c8a',deco:'crown',spark:1,rainbow:1}};
+function curLook(){try{return Object.assign({hair:'lav',outfit:'trainee',circle:'basic'},(S&&S.look)||{})}catch(e){return {hair:'lav',outfit:'trainee',circle:'basic'}}}
+function decoSVG(d){return {
+ star:`<path d="M150 62 l5 10 11 1 -8 7 3 11 -10 -6 -10 6 3 -11 -8 -7 11 -1z" fill="#ffd84d" stroke="${INK}" stroke-width="2.2"/>`,
+ star2:`<path d="M150 62 l5 10 11 1 -8 7 3 11 -10 -6 -10 6 3 -11 -8 -7 11 -1z" fill="#e6304f" stroke="${INK}" stroke-width="2.2"/>`,
+ flower:[0,72,144,216,288].map(a=>`<ellipse transform="rotate(${a} 152 72)" cx="152" cy="62" rx="5.5" ry="8" fill="#ffb3cf" stroke="${INK}" stroke-width="1.8"/>`).join('')+`<circle cx="152" cy="72" r="4" fill="#ffd84d"/>`,
+ bow:`<path d="M152 70 l-16 -10 v20z M152 70 l16 -10 v20z" fill="#e8344f" stroke="${INK}" stroke-width="2.2"/><circle cx="152" cy="70" r="4.5" fill="#e8344f" stroke="${INK}" stroke-width="2"/>`,
+ moon:`<path d="M156 56 a14 14 0 1 0 6 24 a11 11 0 1 1 -6 -24z" fill="#ffe08a" stroke="${INK}" stroke-width="2.2"/>`,
+ crown:`<path d="M70 52 l8 -18 12 12 10 -18 10 18 12 -12 8 18z" fill="#ffd84d" stroke="${INK}" stroke-width="2.6"/><circle cx="100" cy="30" r="3.5" fill="#ff5c8a"/><circle cx="78" cy="36" r="3" fill="#5aa8e8"/><circle cx="122" cy="36" r="3" fill="#5aa8e8"/>`}[d]||'';}
+/* 星夏：主角，練習生（會依更衣室的造型改變） */
 function hoshika(expr='smile',pose=''){
- const e=expr;
- const arm=pose==='point'?`<path d="M150 214 L188 168" stroke="#ffe3d6" stroke-width="13"/><path d="M150 214 L188 168" fill="none" stroke="${INK}" stroke-width="15" opacity="0"/><circle cx="190" cy="164" r="8" fill="#ffe3d6" stroke="${INK}" stroke-width="2.4"/>`
-  :pose==='fist'?`<path d="M148 222 L172 186" stroke="#c9b6f2" stroke-width="16"/><circle cx="175" cy="180" r="10" fill="#ffe3d6" stroke="${INK}" stroke-width="2.4"/>`:'';
- return sv(`
- <path d="M44 120 C30 190 40 238 58 250 L142 250 C160 238 170 190 156 120 Z" fill="#b98fe6" stroke="${INK}" stroke-width="3"/>
- <path d="M160 70 C204 70 214 140 190 186 C182 160 176 120 160 104Z" fill="#c9a2f2" stroke="${INK}" stroke-width="3"/>
- <path d="M56 214 C60 196 140 196 144 214 L150 262 L50 262Z" fill="#fff" stroke="${INK}" stroke-width="3"/>
- <path d="M42 230 C46 212 64 206 72 214 L64 262 L36 262Z" fill="#c9b6f2" stroke="${INK}" stroke-width="3"/><path d="M158 230 C154 212 136 206 128 214 L136 262 L164 262Z" fill="#c9b6f2" stroke="${INK}" stroke-width="3"/>
- <path d="M86 206 L100 224 L114 206" fill="#ff8fb8" stroke="${INK}" stroke-width="2.6"/><path d="M100 222 l-12 12 12 -4 12 4z" fill="#ff8fb8" stroke="${INK}" stroke-width="2.4"/>
+ const e=expr,L=curLook(),H=HAIRS[L.hair]||HAIRS.lav,O=OUTFITS[L.outfit]||OUTFITS.trainee;
+ const sleeve=O.jk;
+ const arm=pose==='point'?`<path d="M150 214 L188 168" stroke="#ffe3d6" stroke-width="13"/><circle cx="190" cy="164" r="8" fill="#ffe3d6" stroke="${INK}" stroke-width="2.4"/>`
+  :pose==='fist'?`<path d="M148 222 L172 186" stroke="${sleeve}" stroke-width="16"/><circle cx="175" cy="180" r="10" fill="#ffe3d6" stroke="${INK}" stroke-width="2.4"/>`:'';
+ const defs=O.rainbow?`<defs><linearGradient id="rbw" x1="0" x2="1"><stop offset="0" stop-color="#ff9fb8"/><stop offset=".33" stop-color="#ffe08a"/><stop offset=".66" stop-color="#a8ecd0"/><stop offset="1" stop-color="#b9a2ff"/></linearGradient></defs>`:'';
+ return sv(`${defs}
+ ${O.cape?`<path d="M30 206 C20 236 22 256 26 262 L174 262 C178 256 180 236 170 206 C150 196 50 196 30 206Z" fill="${O.cape}" stroke="${INK}" stroke-width="3"/>`:''}
+ <path d="M44 120 C30 190 40 238 58 250 L142 250 C160 238 170 190 156 120 Z" fill="${H.d}" stroke="${INK}" stroke-width="3"/>
+ <path d="M160 70 C204 70 214 140 190 186 C182 160 176 120 160 104Z" fill="${H.t}" stroke="${INK}" stroke-width="3"/>
+ <path d="M56 214 C60 196 140 196 144 214 L150 262 L50 262Z" fill="${O.sh}" stroke="${INK}" stroke-width="3"/>
+ ${O.sailor?`<path d="M62 204 L100 236 L138 204 L146 222 L100 250 L54 222Z" fill="#5aa8e8" stroke="${INK}" stroke-width="2.6"/><path d="M66 214 L100 240 L134 214" fill="none" stroke="#fff" stroke-width="2.4"/>`:''}
+ <path d="M42 230 C46 212 64 206 72 214 L64 262 L36 262Z" fill="${O.jk}" stroke="${INK}" stroke-width="3"/><path d="M158 230 C154 212 136 206 128 214 L136 262 L164 262Z" fill="${O.jk}" stroke="${INK}" stroke-width="3"/>
+ <path d="M86 206 L100 224 L114 206" fill="${O.rb}" stroke="${INK}" stroke-width="2.6"/><path d="M100 222 l-12 12 12 -4 12 4z" fill="${O.rb}" stroke="${INK}" stroke-width="2.4"/>
+ ${O.spark?`<path d="M74 236 l2 5 5 1 -4 3 1 5 -4 -3 -4 3 1 -5 -4 -3 5 -1z M128 240 l2 4 4 .8 -3 2.6 .8 4 -3.8 -2 -3.8 2 .8 -4 -3 -2.6 4 -.8z" fill="#ffd84d" stroke="${INK}" stroke-width="1.2"/>`:''}
  <path d="M88 186 h24 v22 h-24z" fill="#ffe3d6" stroke="${INK}" stroke-width="2.6"/>
  <ellipse cx="100" cy="122" rx="56" ry="60" fill="#ffe8de" stroke="${INK}" stroke-width="3"/>
  ${eyes(78,122,136,'#8b5cf6',e)}
  <ellipse cx="66" cy="156" rx="8" ry="4" fill="#ff9fb8" opacity=".7"/><ellipse cx="134" cy="156" rx="8" ry="4" fill="#ff9fb8" opacity=".7"/>
  ${mouth(100,164,e)}
- <path d="M42 120 C36 58 72 44 100 44 C134 44 166 60 158 122 C150 100 140 92 132 86 C134 98 126 108 120 112 C120 98 112 90 104 86 C100 100 86 108 74 110 C80 100 80 92 78 88 C66 96 54 106 42 120Z" fill="#d9b3ff" stroke="${INK}" stroke-width="3"/>
+ <path d="M42 120 C36 58 72 44 100 44 C134 44 166 60 158 122 C150 100 140 92 132 86 C134 98 126 108 120 112 C120 98 112 90 104 86 C100 100 86 108 74 110 C80 100 80 92 78 88 C66 96 54 106 42 120Z" fill="${H.c}" stroke="${INK}" stroke-width="3"/>
  <path d="M70 64 q20 -10 44 -4" fill="none" stroke="#fff" stroke-width="4" opacity=".6"/>
- <path d="M150 62 l5 10 11 1 -8 7 3 11 -10 -6 -10 6 3 -11 -8 -7 11 -1z" fill="#ffd84d" stroke="${INK}" stroke-width="2.2"/>
+ ${decoSVG(O.deco)}
  ${arm}`,'0 0 210 262');
 }
+/* ===== 魔法陣收藏 ===== */
+const CIRCLES={
+ basic:{n:'基礎六芒陣',c:'#a78bfa',k:'hex'},flower:{n:'花瓣陣',c:'#ff8fb8',k:'petal'},moon:{n:'月光陣',c:'#7fb4ff',k:'moon'},snow:{n:'雪花陣',c:'#7fd8e8',k:'snow'},
+ heart:{n:'愛心陣',c:'#ff6f9f',k:'heart'},sun:{n:'太陽陣',c:'#ffb020',k:'sun'},galaxy:{n:'銀河陣',c:'#8c6cff',k:'galaxy'},rainbow:{n:'彩虹終極陣',c:'#ff5c8a',k:'rainbow'}};
+function circleArt(id,r=54){const C=CIRCLES[id]||CIRCLES.basic,c=C.c;let g=`<circle r="${r+6}" fill="${c}" opacity=".16"/><circle r="${r}" fill="none" stroke="${c}" stroke-width="3.5"/><circle r="${r*.8}" fill="none" stroke="${c}" stroke-width="1.6" stroke-dasharray="4 4"/>`;
+ const rot=(n,f)=>[...Array(n)].map((_,i)=>f(i*360/n)).join('');
+ if(C.k==='hex')return magicCircle(r,c);
+ if(C.k==='petal')g+=rot(8,a=>`<ellipse transform="rotate(${a})" cy="${-r*.45}" rx="${r*.14}" ry="${r*.32}" fill="none" stroke="${c}" stroke-width="2"/>`)+`<circle r="${r*.14}" fill="${c}"/>`;
+ if(C.k==='moon')g+=`<path d="M${r*.1} ${-r*.5} a${r*.5} ${r*.5} 0 1 0 0 ${r} a${r*.38} ${r*.38} 0 1 1 0 ${-r}z" fill="${c}" opacity=".8"/>`+rot(6,a=>`<circle transform="rotate(${a})" cy="${-r*.8}" r="3" fill="${c}"/>`);
+ if(C.k==='snow')g+=rot(6,a=>`<path transform="rotate(${a})" d="M0 0V${-r*.7}M0 ${-r*.45}l${r*.14} ${-r*.14}M0 ${-r*.45}l${-r*.14} ${-r*.14}" stroke="${c}" stroke-width="2.4" fill="none"/>`);
+ if(C.k==='heart')g+=rot(4,a=>`<path transform="rotate(${a}) translate(0 ${-r*.48}) scale(${r/90})" d="M0 12 C-22 -4 -10 -22 0 -10 C10 -22 22 -4 0 12z" fill="${c}" opacity=".85"/>`)+`<circle r="${r*.12}" fill="${c}"/>`;
+ if(C.k==='sun')g+=rot(12,a=>`<path transform="rotate(${a})" d="M0 ${-r*.3}L${r*.07} ${-r*.62}L0 ${-r*.72}L${-r*.07} ${-r*.62}Z" fill="${c}"/>`)+`<circle r="${r*.28}" fill="none" stroke="${c}" stroke-width="3"/>`;
+ if(C.k==='galaxy')g+=`<path d="M0 0 C${r*.3} ${-r*.4} ${r*.7} ${-r*.1} ${r*.6} ${r*.3}M0 0 C${-r*.3} ${r*.4} ${-r*.7} ${r*.1} ${-r*.6} ${-r*.3}" stroke="${c}" stroke-width="3" fill="none"/>`+rot(10,a=>`<circle transform="rotate(${a})" cy="${-r*(.3+(a%72)/200)}" r="2" fill="#fff6c2"/>`);
+ if(C.k==='rainbow'){const cs=['#ff8fb8','#ffd84d','#a8ecd0','#86c4f5','#b9a2ff'];g=`<circle r="${r+6}" fill="#fff" opacity=".2"/>`+cs.map((x,i)=>`<circle r="${r-i*7}" fill="none" stroke="${x}" stroke-width="5"/>`).join('')+rot(8,a=>`<path transform="rotate(${a}) translate(0 ${-r*.25})" d="M0 -6l2 4 4 1 -3 3 1 4 -4 -2 -4 2 1 -4 -3 -3 4 -1z" fill="#fff"/>`);}
+ return g;}
 /* 露米娜老師：三百歲魔導師 */
 function lumina(expr='calm',pose=''){
  const staff=pose==='staff'?`<path d="M176 262 L186 96" stroke="#7a5a3a" stroke-width="7"/><circle cx="187" cy="88" r="12" fill="#9ee7ff" stroke="${INK}" stroke-width="2.6"/><path d="M187 70v-8M205 88h8M169 88h-8" stroke="#9ee7ff" stroke-width="3"/>`:'';
@@ -198,6 +272,19 @@ const BG={
  room:'linear-gradient(#fff4e8,#ffe0ec)',flash:'radial-gradient(circle,#fff 0,#e9d8ff 40%,#b79cff 100%)',
  stage:'linear-gradient(#b9e3ff 0,#e9dcff 60%,#ffe6f2 100%)',magic:'radial-gradient(circle at 50% 70%,#efe6ff 0,#cbb7ff 60%,#9d86ef 100%)',
  night:'linear-gradient(#2a2250,#5a3f8c 70%,#8d5fb0)'};
+/* 毛球獸：被鎖鏈拴住的守護獸 */
+function beast(expr='smile'){
+ const e=expr==='happy'?`<path d="M58 66q8 -9 16 0M94 66q8 -9 16 0" fill="none" stroke="${INK}" stroke-width="3.4"/>`:expr==='worry'?`<ellipse cx="66" cy="68" rx="7" ry="8" fill="${INK}"/><ellipse cx="102" cy="68" rx="7" ry="8" fill="${INK}"/><circle cx="68" cy="65" r="2.6" fill="#fff"/><circle cx="104" cy="65" r="2.6" fill="#fff"/><path d="M56 52l16 4M112 52l-16 4" stroke="${INK}" stroke-width="2.6"/>`:`<ellipse cx="66" cy="68" rx="7" ry="8" fill="${INK}"/><ellipse cx="102" cy="68" rx="7" ry="8" fill="${INK}"/><circle cx="68" cy="65" r="2.6" fill="#fff"/><circle cx="104" cy="65" r="2.6" fill="#fff"/>`;
+ return sv(`<path d="M20 70 C2 60 4 34 22 30 C28 44 34 52 40 56Z" fill="#ffe3b3" stroke="${INK}" stroke-width="2.8"/><path d="M148 70 C166 60 164 34 146 30 C140 44 134 52 128 56Z" fill="#ffe3b3" stroke="${INK}" stroke-width="2.8"/>
+ <path d="M30 120 C18 96 24 40 84 34 C144 40 150 96 138 120 C130 140 38 140 30 120Z" fill="#fff4dc" stroke="${INK}" stroke-width="3"/>
+ ${[40,60,84,108,128].map(x=>`<path d="M${x-10} ${x%3?40:44} q10 -14 20 0" fill="#fff4dc" stroke="${INK}" stroke-width="2.6"/>`).join('')}
+ <path d="M60 24 L52 4 L72 20Z M108 24 L116 4 L96 20Z" fill="#ffb84d" stroke="${INK}" stroke-width="2.6"/>
+ ${e}<ellipse cx="84" cy="84" rx="10" ry="7" fill="#ffc9d6" stroke="${INK}" stroke-width="2.4"/><path d="M78 96q6 6 12 0" fill="none" stroke="${INK}" stroke-width="2.4"/>
+ <ellipse cx="52" cy="84" rx="8" ry="4.5" fill="#ff9fb8" opacity=".7"/><ellipse cx="116" cy="84" rx="8" ry="4.5" fill="#ff9fb8" opacity=".7"/>
+ <path d="M70 126 v14 M98 126 v14" stroke="${INK}" stroke-width="3"/><circle cx="84" cy="120" r="7" fill="#c0c4d6" stroke="${INK}" stroke-width="2.4"/><path d="M84 127 q10 8 28 6" fill="none" stroke="#8a8fa8" stroke-width="4" stroke-dasharray="6 3"/>`,'0 0 168 146');
+}
+CH.g=beast;CHN.g='毛球獸';
+Object.assign(BG,{forest:'linear-gradient(#c9f2d9,#e8ffe9 55%,#b9e6a8)',dungeon:'linear-gradient(#3b3458,#5a4f7a 60%,#2a2540)',sky:'linear-gradient(#8fd3ff,#d9f0ff 60%,#fff6e0)',city:'linear-gradient(#ffd6a8,#ffb3c8 55%,#9d86ef)'});
 
 /* ===== 第一話：3.14 的祕密（康軒六上 第6單元 圓周長） ===== */
 const R=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
@@ -222,45 +309,50 @@ const EP1={
  ],
  card:{title:'第一章咒語：圓周長',lines:['<b>找</b>：題目給的是<b>半徑</b>還是<b>直徑</b>？半徑要先 ×2 變成直徑。','<b>算</b>：圓周長 ＝ 直徑 × 3.14','<b>查</b>：單位對嗎？答案大約是直徑的 3 倍嗎？']},
  missions:[
-  {who:'p',say:'第一座魔法陣舞台要畫邊線了噗！',
+  {who:'p',teach:'圓周長，就是沿著圓的邊邊走一整圈的長度噗！老師的咒語是「直徑 × 3.14」。直徑就是穿過正中間、從這一邊連到另一邊的那條線。題目已經給妳直徑的話，直接乘 3.14 就好噗！',
    gen:()=>{const d=pick([6,8,12,15,20]);return {t:`魔法陣舞台的直徑是 ${d} 公尺。畫一圈邊線，需要多長的星光粉？`,pic:circlePic('d',d),
-    steps:[{q:'題目給的是什麼？',o:['直徑','半徑','圓周長'],a:0,h:'穿過圓心、從一邊到另一邊的線是直徑。'},
-           {q:'圓周長怎麼算？',o:[`${d} × 3.14`,`${d} ÷ 3.14`,`${d} × 2 × 3.14`],a:0,h:'圓周長 ＝ 直徑 × 3.14，題目已經給直徑了。'}],
+    steps:[{q:'題目給的是什麼？',o:['直徑','半徑','圓周長'],a:0,h:'噗噗：看圖上紅色那條線，它穿過正中間、從這一邊連到另一邊，所以是「直徑」噗！'},
+           {q:'圓周長怎麼算？',o:[`${d} × 3.14`,`${d} ÷ 3.14`,`${d} × 2 × 3.14`],a:0,h:'噗噗：咒語是「直徑 × 3.14」。題目已經給直徑了，不用再乘 2 噗！'}],
     ans:fix(d*3.14),unit:'公尺',why:`${d} × 3.14 ＝ ${fix(d*3.14)}`};}},
-  {who:'p',say:'這次給的是半徑噗，小心陷阱！',
-   gen:()=>{const r=pick([3,5,7,9,10]);return {t:`另一座魔法陣的半徑是 ${r} 公尺。它的邊線有多長？`,pic:circlePic('r',r),
-    steps:[{q:'題目給的是什麼？',o:['半徑','直徑','圓周長'],a:0,h:'從圓心到邊邊的線是半徑。'},
-           {q:'直徑是多少？',o:[`${r*2} 公尺`,`${r} 公尺`,`${r/2} 公尺`],a:0,h:'直徑是半徑的 2 倍。'},
-           {q:'圓周長怎麼算？',o:[`${r*2} × 3.14`,`${r} × 3.14`,`${r*2} ÷ 3.14`],a:0,h:'用直徑 × 3.14。'}],
+  {who:'l',teach:'這張設計圖只寫了「半徑」。半徑是從圓心走到邊邊，只有直徑的一半那麼長。所以要先把半徑 × 2 變成直徑，再乘 3.14。很多人會忘記這一步——妳不會的。',
+   gen:()=>{const r=pick([3,5,7,9,10]);return {t:`第二座魔法陣的設計圖上，半徑是 ${r} 公尺。它的邊線有多長？`,pic:circlePic('r',r),
+    steps:[{q:'題目給的是什麼？',o:['半徑','直徑','圓周長'],a:0,h:'露米娜老師：紅線是從正中間的點，走到邊邊就停了，只有一半，這是「半徑」。'},
+           {q:'直徑是多少？',o:[`${r*2} 公尺`,`${r} 公尺`,`${r/2} 公尺`],a:0,h:'露米娜老師：兩個半徑接起來，就是一條直徑。所以要乘 2。'},
+           {q:'圓周長怎麼算？',o:[`${r*2} × 3.14`,`${r} × 3.14`,`${r*2} ÷ 3.14`],a:0,h:'露米娜老師：咒語要用「直徑」乘 3.14，不是半徑喔。'}],
     ans:fix(r*2*3.14),unit:'公尺',why:`${r} × 2 ＝ ${r*2}，${r*2} × 3.14 ＝ ${fix(r*2*3.14)}`};}},
-  {who:'l',say:'反過來想：知道一圈多長，能找出直徑嗎？',
-   gen:()=>{const d=pick([5,10,15,20,25,30]);const c=fix(d*3.14);return {t:`星光粉剛好畫完一圈 ${c} 公尺的魔法陣。這個魔法陣的直徑是多少公尺？`,pic:circlePic('c',c),
-    steps:[{q:'題目給的是什麼？',o:['圓周長','直徑','半徑'],a:0,h:'「畫完一圈」的長度就是圓周長。'},
-           {q:'直徑怎麼算？',o:[`${c} ÷ 3.14`,`${c} × 3.14`,`${c} ÷ 2`],a:0,h:'圓周長 ＝ 直徑 × 3.14，倒過來就是 直徑 ＝ 圓周長 ÷ 3.14。'}],
+  {who:'l',teach:'這次反過來想。我們知道「直徑 × 3.14 ＝ 一圈的長度」。那如果已經知道一圈有多長，只要把它「÷ 3.14」，就能回到直徑。乘法倒過來，就是除法。',
+   gen:()=>{const d=pick([5,10,15,20,25,30]);const c=fix(d*3.14);return {t:`只剩一袋星光粉，剛好能畫 ${c} 公尺長的邊線。用它畫一整圈，魔法陣的直徑可以是多少公尺？`,pic:circlePic('c',c),
+    steps:[{q:'題目給的是什麼？',o:['圓周長（一圈的長度）','直徑','半徑'],a:0,h:'露米娜老師：星光粉要畫「一整圈」的邊線，所以給的是一圈的長度，也就是圓周長。'},
+           {q:'直徑怎麼算？',o:[`${c} ÷ 3.14`,`${c} × 3.14`,`${c} ÷ 2`],a:0,h:'露米娜老師：直徑 × 3.14 才會變成一圈；現在要倒回去，就用一圈的長度 ÷ 3.14。'}],
     ans:d,unit:'公尺',why:`${c} ÷ 3.14 ＝ ${d}`};}},
-  {who:'p',say:'半圓形舞台！燈串要掛滿整個邊邊噗！',
-   gen:()=>{const d=pick([4,6,8,10,12]);return {t:`半圓形舞台的直徑是 ${d} 公尺。沿著舞台的邊（彎彎的部分加上直線）掛一圈燈串，要多長？`,pic:circlePic('half',d),
-    steps:[{q:'半圓的周長包含哪些？',o:['彎彎的弧線 ＋ 直線（直徑）','只有彎彎的弧線','整個圓的圓周長'],a:0,h:'用手指沿著半圓的邊描一圈，直線那一段也要算！'},
-           {q:'彎彎的弧線怎麼算？',o:[`${d} × 3.14 ÷ 2`,`${d} × 3.14`,`${d} ÷ 2 × 3.14 ÷ 2`],a:0,h:'弧線是整個圓周長的一半。'}],
+  {who:'p',teach:'圓的周長是整個圓繞一圈；半圓的周長要記得，除了彎彎的那一邊之外，直的那條線也要算哦！彎彎的那一邊是整圈的一半，所以是「直徑 × 3.14 ÷ 2」，最後再加上直線（直徑）噗！',
+   gen:()=>{const d=pick([4,6,8,10,12]);return {t:`觀眾席前面要蓋一座半圓形舞台，直徑是 ${d} 公尺。沿著舞台的邊（彎彎的部分加上直線）掛一圈燈串，要多長？`,pic:circlePic('half',d),
+    steps:[{q:'半圓的周長包含哪些？',o:['彎彎的弧線 ＋ 直的那條線','只有彎彎的弧線','整個圓的圓周長'],a:0,h:'噗噗：用手指沿著半圓的邊描一圈看看，描完彎彎的地方，還要沿著直線走回來，直線也要算噗！'},
+           {q:'彎彎的弧線怎麼算？',o:[`${d} × 3.14 ÷ 2`,`${d} × 3.14`,`${d} ÷ 2 × 3.14 ÷ 2`],a:0,h:'噗噗：弧線只有整圈的一半，所以整圈「直徑 × 3.14」算完，再 ÷ 2 噗！'}],
     ans:fix(d*3.14/2+d),unit:'公尺',why:`${d} × 3.14 ÷ 2 ＝ ${fix(d*3.14/2)}，再加上直徑 ${d}，${fix(d*3.14/2)} ＋ ${d} ＝ ${fix(d*3.14/2+d)}`};}},
-  {who:'l',say:'流星團的魔法車輪來了。妳算得出它跑多遠嗎？',
-   gen:()=>{const d=pick([0.5,0.6,0.8,1.2]),n=pick([5,10,20]);return {t:`魔法車輪的直徑是 ${d} 公尺。車輪滾了 ${n} 圈，車子前進了幾公尺？`,pic:circlePic('wheel',d),
-    steps:[{q:'車輪滾 1 圈，前進的距離是？',o:['車輪的圓周長','車輪的直徑','車輪的半徑'],a:0,h:'輪子滾一圈，剛好把一圈的邊貼在地上一次。'},
-           {q:'滾 1 圈前進多遠？',o:[`${d} × 3.14 ＝ ${fix(d*3.14)} 公尺`,`${d} × 2 ＝ ${d*2} 公尺`,`${d} 公尺`],a:0,h:'1 圈 ＝ 直徑 × 3.14。'},
-           {q:`滾 ${n} 圈呢？`,o:[`${fix(d*3.14)} × ${n}`,`${fix(d*3.14)} ÷ ${n}`,`${fix(d*3.14)} ＋ ${n}`],a:0,h:`有 ${n} 個一圈，就是乘 ${n}。`}],
+  {who:'l',teach:'車輪滾一圈的時候，輪子的邊剛好整圈貼過地面一次，所以車子前進的距離，就是車輪的一個圓周長。滾了幾圈，就乘幾次。',
+   gen:()=>{const d=pick([0.5,0.6,0.8,1.2]),n=pick([5,10,20]);return {t:`流星團的魔法車輪，直徑是 ${d} 公尺。車輪滾了 ${n} 圈，車子前進了幾公尺？`,pic:circlePic('wheel',d),
+    steps:[{q:'車輪滾 1 圈，前進的距離是？',o:['車輪的圓周長','車輪的直徑','車輪的半徑'],a:0,h:'露米娜老師：想像在輪子的邊塗上顏料，滾一圈之後，地上的顏料線剛好就是一整圈的長度。'},
+           {q:'滾 1 圈前進多遠？',o:[`${d} × 3.14 ＝ ${fix(d*3.14)} 公尺`,`${d} × 2 ＝ ${d*2} 公尺`,`${d} 公尺`],a:0,h:'露米娜老師：一圈就是圓周長，用「直徑 × 3.14」。'},
+           {q:`滾 ${n} 圈呢？`,o:[`${fix(d*3.14)} × ${n}`,`${fix(d*3.14)} ÷ ${n}`,`${fix(d*3.14)} ＋ ${n}`],a:0,h:`露米娜老師：有 ${n} 個「一圈」，就是一圈的長度乘 ${n}。`}],
     ans:fix(d*3.14*n),unit:'公尺',why:`${d} × 3.14 ＝ ${fix(d*3.14)}，${fix(d*3.14)} × ${n} ＝ ${fix(d*3.14*n)}`};}}
  ],
- // 每次只出 3 題：第1題從A組抽、第2題從B組抽、第3題固定魔王題
- slots:[[0,1],[2,3],[4]],
+ // 任務之間的劇情
  between:[
-  {bg:'magic',fx:'sparkle',c:[['h','happy','fist',32],['p','happy','',74]],b:[['h','第一座魔法陣亮了！'],['p','下一個任務更難噗，加油！']]},
-  {bg:'night',c:[['r','cool','',60],['p','surprise','',22]],b:[['r','哼，運氣不錯嘛。接下來是我們流星團的魔法車輪，妳算得出來嗎？']]}
+  [{bg:'magic',fx:'sparkle',c:[['h','happy','fist',32],['p','happy','',74]],b:[['h','第一座魔法陣舞台亮了！'],['p','好漂亮噗！可是⋯⋯第二座的設計圖怎麼只寫了一半？']]},
+   {bg:'magic',c:[['l','calm','',30],['h','think','',72]],b:[['l','那是「半徑」。設計師常常只寫半徑。'],['h','半徑⋯⋯跟直徑不一樣嗎？']]}],
+  [{bg:'stage',c:[['p','surprise','',30],['h','worry','',70]],b:[['p','糟糕噗！星光粉只剩最後一袋了！'],['h','那要把魔法陣畫多大，才能剛好用完？']]},
+   {bg:'stage',c:[['l','smile','staff',50]],b:[['l','不要慌。知道一圈有多長，就能把直徑找回來。']]}],
+  [{bg:'stage',fx:'sparkle',c:[['h','laugh','fist',35],['p','happy','',74]],b:[['h','剛剛好用完！一粒都沒浪費！'],['p','觀眾越來越多了噗！要在前面加一座半圓形舞台！']]},
+   {bg:'stage',c:[['h','think','',30],['p','smile','',72]],b:[['h','半圓的話，就是一半的圓周長吧？'],['p','先別急噗！用手指沿著半圓的邊描一圈看看⋯⋯']]}],
+  [{bg:'night',c:[['r','cool','',62],['h','surprise','',24]],b:[['r','哼，舞台蓋得不錯嘛。不過我們流星團的魔法車輪，已經繞著廣場跑了好幾圈了。'],['h','妳、妳是誰！？']]},
+   {bg:'night',c:[['r','cool','',62],['p','worry','',22]],b:[['r','我是流星團隊長，夜璃。算得出我的車輪跑了多遠，就算妳贏。']]}]
  ],
  end:[
-  {bg:'stage',fx:'sparkle',c:[['h','laugh','fist',35],['p','happy','',75]],b:[['h','魔法陣舞台⋯⋯亮起來了！'],['p','一粒星光粉都沒浪費噗！']]},
-  {bg:'stage',c:[['l','smile','staff',50]],b:[['l','很好。記住咒語：找直徑、乘 3.14、檢查答案。這就是妳的第一個魔法。']]},
-  {bg:'night',cap:'就在這時候⋯⋯',c:[['r','cool','',62],['h','surprise','',24]],b:[['r','哼，會畫圓就得意了？下次的「扇形舞台」，妳一定畫不出來。'],['h','妳、妳是誰！？']]},
-  {bg:'night',cap:'第一話　完',c:[['p','surprise','',50]],b:[['p','那是對手「流星團」的隊長——夜璃噗！下一話見！']]}
+  {bg:'night',c:[['r','worry','',62],['h','happy','fist',26]],b:[['r','⋯⋯居然算對了。'],['h','因為我學會咒語了！']]},
+  {bg:'stage',fx:'sparkle',c:[['h','laugh','fist',35],['p','happy','',75]],b:[['h','所有的魔法陣舞台都亮起來了！'],['p','第一場演唱會可以開始了噗！']]},
+  {bg:'stage',c:[['l','smile','staff',50]],b:[['l','記住：先找出直徑，再乘 3.14，最後檢查答案合不合理。這就是妳的第一個魔法。']]},
+  {bg:'night',cap:'第一話　完',c:[['r','cool','',62],['p','surprise','',22]],b:[['r','下一次，比的是「扇形舞台」。妳一定畫不出來。'],['p','下一話見噗！']]}
  ]
 };
 const EPISODES=[
@@ -268,7 +360,7 @@ const EPISODES=[
  {n:2,t:'扇形舞台大作戰',s:'扇形周長・複合圖形周長',u:'第6單元'},
  {n:3,t:'切開魔法陣',s:'圓面積公式',u:'第7單元'},
  {n:4,t:'封印陣的空隙',s:'扇形面積・塗色部分面積',u:'第7單元'},
- {n:5,t:'被鎖住的守護獸',s:'繩子能走到的範圍',u:'第7單元'},
+ {n:5,t:'被鎖住的守護獸',s:'鎖鏈能走到的範圍（綁繩子題）',u:'第7單元'},
  {n:6,t:'飛行掃帚競速',s:'認識速率',u:'第8單元'},
  {n:7,t:'地下城大逃脫',s:'距離・時間・速率',u:'第8單元'},
  {n:8,t:'巡迴演唱會',s:'時速・分速・秒速換算',u:'第8單元'}
@@ -283,10 +375,328 @@ function circlePic(k,v){
  if(k==='wheel')return sv(`<path d="M10 128H210" stroke="${INK}" stroke-width="3"/><path d="M20 128h170" stroke="#ccc" stroke-width="2" stroke-dasharray="6 6" transform="translate(0 8)"/><g transform="translate(70 88)"><circle r="40" fill="#fff" stroke="${INK}" stroke-width="4"/>${[0,45,90,135].map(a=>`<path d="M0 -36V36" stroke="${C}" stroke-width="3" transform="rotate(${a})"/>`).join('')}<circle r="6" fill="${L}"/><path d="M-40 0H40" stroke="${L}" stroke-width="3" opacity=".7"/></g><text x="70" y="40" text-anchor="middle" font-size="14" font-weight="900" fill="${L}">直徑 ${v} 公尺</text><path d="M120 88h60" stroke="${C}" stroke-width="4"/><path d="M180 88l-10 -7v14z" fill="${C}"/>`,'0 0 220 146');
 }
 
+/* ===== 第2～8話題目圖 ===== */
+const PC='#7c5cff',PL='#ff5c8a',PY='#ffd84d',PF='#d9ccff';
+const plab=(x,y,t,c=PL)=>`<rect x="${x-t.length*4.2-8}" y="${y-13}" width="${t.length*8.4+16}" height="22" rx="8" fill="#fff" stroke="${c}" stroke-width="2"/><text x="${x}" y="${y+3}" text-anchor="middle" font-size="13.5" font-weight="900" fill="${c}">${t}</text>`;
+const P=(cx,cy,r,a)=>[cx+r*Math.cos(a),cy+r*Math.sin(a)].map(v=>v.toFixed(1)).join(' ');
+function sectorPic(r,deg,mode){const cx=110,cy=deg<=180?118:90,R=deg<=180?86:66,a0=-Math.PI/2-(deg*Math.PI/180)/2,a1=a0+deg*Math.PI/180,big=deg>180?1:0;
+ const arc=`M${P(cx,cy,R,a0)} A${R} ${R} 0 ${big} 1 ${P(cx,cy,R,a1)}`;
+ let g=`<circle cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="#ddd" stroke-width="1.5" stroke-dasharray="4 4"/>`;
+ g+=`<path d="M${cx} ${cy} L${P(cx,cy,R,a0)} A${R} ${R} 0 ${big} 1 ${P(cx,cy,R,a1)}Z" fill="${mode==='area'?PF:'#f4f0ff'}" stroke="${PC}" stroke-width="3"/>`;
+ if(mode==='arc'||mode==='per')g+=`<path d="${arc}" fill="none" stroke="${PY}" stroke-width="7" stroke-dasharray="2 8" stroke-linecap="round"/>`;
+ if(mode==='per')g+=`<path d="M${P(cx,cy,R,a0)} L${cx} ${cy} L${P(cx,cy,R,a1)}" fill="none" stroke="${PL}" stroke-width="4"/>`;
+ const m=(a0+a1)/2;g+=`<path d="M${P(cx,cy,18,a0)} A18 18 0 ${big} 1 ${P(cx,cy,18,a1)}" fill="none" stroke="${INK}" stroke-width="2"/>`;
+ const lm=deg>180?m:m+Math.PI;g+=`<text x="${cx+(deg>180?34:30)*Math.cos(lm)}" y="${cy+(deg>180?34:30)*Math.sin(lm)+5}" text-anchor="middle" font-size="13" font-weight="900" fill="${INK}">${deg}°</text>`;
+ const lx=cx+R*.55*Math.cos(a1),ly=cy+R*.55*Math.sin(a1);g+=plab(lx+(deg>180?0:26),ly+4,r+' 公尺');
+ return sv(g,`0 0 220 ${deg<=180?150:170}`);}
+function trackPic(L,d){const s=Math.min(110/L,60/d),w=L*s,h=d*s,x=110-w/2,y=70-h/2;
+ return sv(`<path d="M${x} ${y}H${x+w}A${h/2} ${h/2} 0 0 1 ${x+w} ${y+h}H${x}A${h/2} ${h/2} 0 0 1 ${x} ${y}Z" fill="#c9f2d9" stroke="${PC}" stroke-width="4"/><path d="M${x} ${y}V${y+h}M${x+w} ${y}V${y+h}" stroke="#999" stroke-dasharray="4 4" stroke-width="2"/>${plab(110,y-14,L+' 公尺')}${plab(x+w+h/2+30,70,d+' 公尺',PC)}`,'0 0 260 150');}
+function squareArcs(a,mode){const s=110,x=55,y=18;let g=`<rect x="${x}" y="${y}" width="${s}" height="${s}" fill="#fff" stroke="${INK}" stroke-width="2.5"/>`;
+ const arc1=`M${x} ${y} A${s} ${s} 0 0 1 ${x+s} ${y+s}`,arc2=`M${x} ${y} A${s} ${s} 0 0 0 ${x+s} ${y+s}`;
+ if(mode==='leafper')g+=`<path d="${arc1}" fill="none" stroke="${PC}" stroke-width="5"/><path d="${arc2}" fill="none" stroke="${PL}" stroke-width="5"/>`;
+ if(mode==='leafarea')g+=`<path d="${arc1} A${s} ${s} 0 0 1 ${x} ${y}" fill="${PF}" stroke="${PC}" stroke-width="3"/>`;
+ if(mode==='corner')g=`<rect x="${x}" y="${y}" width="${s}" height="${s}" fill="${PF}" stroke="${INK}" stroke-width="2.5"/><path d="M${x} ${y+s} L${x} ${y} A${s} ${s} 0 0 1 ${x+s} ${y+s}Z" fill="#fff" stroke="${PC}" stroke-width="3"/>`;
+ if(mode==='circle')g=`<rect x="${x}" y="${y}" width="${s}" height="${s}" fill="${PF}" stroke="${INK}" stroke-width="2.5"/><circle cx="${x+s/2}" cy="${y+s/2}" r="${s/2}" fill="#fff" stroke="${PC}" stroke-width="3"/>`;
+ return sv(g+plab(x+s/2,y+s+18,a+' 公尺'),'0 0 220 160');}
+function halfAreaPic(d){return sv(`<path d="M30 112 A80 80 0 0 1 190 112Z" fill="${PF}" stroke="${PC}" stroke-width="4"/><path d="M30 112H190" stroke="${PL}" stroke-width="4"/>${plab(110,128,d+' 公尺')}`,'0 0 220 146');}
+function ringPic(c){return sv(`<g transform="translate(110 78)">${magicCircle(62,PC)}<circle r="62" fill="${PF}" opacity=".55"/><circle r="66" fill="none" stroke="${PY}" stroke-width="5" stroke-dasharray="2 8"/></g>${plab(110,160,'一圈 '+c+' 公尺')}`,'0 0 220 176');}
+function pizzaPic(D,d){const pz=(cx,cy,r)=>`<circle cx="${cx}" cy="${cy}" r="${r}" fill="#ffd27a" stroke="#c07a2a" stroke-width="4"/><circle cx="${cx}" cy="${cy}" r="${r-6}" fill="#ff8f6b" opacity=".75"/>${[0,1,2,3,4].map(i=>`<circle cx="${cx+r*.45*Math.cos(i*1.3)}" cy="${cy+r*.45*Math.sin(i*1.3)}" r="${r*.09}" fill="#c0392b"/>`).join('')}`;
+ return sv(`${pz(66,74,58)}${plab(66,150,'直徑 '+D+' 公分')}${pz(170,48,38)}${pz(170,118,38)}${plab(170,170,'直徑 '+d+' 公分 ×2')}`,'0 0 230 186');}
+/* 守護獸被拴在高塔牆角：塔 w×h，繩長 L */
+function barnPic(w,h,L,tie){const s=Math.min(62/Math.max(L,w,h),8),R=L*s,W=w*s,H=h*s;let cx,cy,g='';
+ const sect=(x,y,r,a0,a1,f)=>`<path d="M${x} ${y} L${P(x,y,r,a0)} A${r} ${r} 0 ${(a1-a0)>Math.PI?1:0} 1 ${P(x,y,r,a1)}Z" fill="${f}" stroke="#3f9a5a" stroke-width="2"/>`;
+ if(tie==='corner'){cx=120;cy=88;// 塔在右下：塔的左上角是拴點
+  g+=sect(cx,cy,R,Math.PI*.5,Math.PI*2,'#c9f2d9');
+  if(L>h)g+=sect(cx,cy+H,(L-h)*s,0,Math.PI*.5,'#a8e6bd');
+  if(L>w)g+=sect(cx+W,cy,(L-w)*s,0,Math.PI*.5,'#a8e6bd').replace(/0 0 1/,'0 0 1');
+  g+=`<rect x="${cx}" y="${cy}" width="${W}" height="${H}" fill="#e7d3b8" stroke="${INK}" stroke-width="3"/><text x="${cx+W/2}" y="${cy+H/2+5}" text-anchor="middle" font-size="13" font-weight="900" fill="${INK}">高塔</text>`;
+  g+=`<path d="M${cx} ${cy} L${P(cx,cy,R,Math.PI*1.25)}" stroke="#8a6a3a" stroke-width="3" stroke-dasharray="5 3"/><circle cx="${cx}" cy="${cy}" r="5" fill="${PL}"/>`;
+  g+=plab(cx-R*.45-6,cy-R*.45-10,'鎖鏈 '+L)+`<text x="${cx+W/2}" y="${cy-6}" text-anchor="middle" font-size="12" font-weight="900" fill="${INK}">${w}</text><text x="${cx+W+12}" y="${cy+H/2+4}" text-anchor="middle" font-size="12" font-weight="900" fill="${INK}">${h}</text>`;}
+ else if(tie==='wall'){cx=120;cy=96;g+=sect(cx,cy,R,Math.PI,Math.PI*2,'#c9f2d9')+`<rect x="${cx-W/2}" y="${cy}" width="${W}" height="${H}" fill="#e7d3b8" stroke="${INK}" stroke-width="3"/><text x="${cx}" y="${cy+H/2+5}" text-anchor="middle" font-size="13" font-weight="900" fill="${INK}">城牆</text><path d="M${cx} ${cy} L${P(cx,cy,R,Math.PI*1.3)}" stroke="#8a6a3a" stroke-width="3" stroke-dasharray="5 3"/><circle cx="${cx}" cy="${cy}" r="5" fill="${PL}"/>`+plab(cx-R*.4,cy-R*.6,'鎖鏈 '+L);}
+ else {cx=120;cy=88;g+=`<circle cx="${cx}" cy="${cy}" r="${R}" fill="#c9f2d9" stroke="#3f9a5a" stroke-width="2"/><path d="M${cx} ${cy} L${cx+R} ${cy}" stroke="#8a6a3a" stroke-width="3" stroke-dasharray="5 3"/><circle cx="${cx}" cy="${cy}" r="7" fill="#b07a4a" stroke="${INK}" stroke-width="2"/>`+plab(cx+R/2,cy-12,'鎖鏈 '+L);}
+ return sv(g,'0 0 240 180');}
+/* 速率：路線圖 */
+function routePic(items){// items:[{n,d,t,c}]
+ return sv(items.map((it,i)=>{const y=34+i*48,len=Math.min(190,it.w||190);return `<text x="8" y="${y-10}" font-size="13" font-weight="900" fill="${it.c||PC}">${it.n}</text><path d="M14 ${y}H${14+len}" stroke="${it.c||PC}" stroke-width="7" stroke-linecap="round"/><circle cx="14" cy="${y}" r="6" fill="#fff" stroke="${INK}" stroke-width="2"/><path d="M${14+len} ${y-14}v14" stroke="${INK}" stroke-width="2"/><path d="M${14+len} ${y-14}l12 4 -12 4z" fill="${PL}"/><text x="${14+len/2}" y="${y+18}" text-anchor="middle" font-size="12" font-weight="800" fill="${INK}">${it.lab}</text>`}).join(''),`0 0 230 ${items.length*48+20}`);}
+function clockPic(t){return sv(`<circle cx="60" cy="60" r="46" fill="#fff" stroke="${INK}" stroke-width="4"/>${[...Array(12)].map((_,i)=>`<path d="M60 18v8" stroke="${INK}" stroke-width="2.4" transform="rotate(${i*30} 60 60)"/>`).join('')}<path d="M60 60V30" stroke="${PL}" stroke-width="4" stroke-linecap="round"/><path d="M60 60L80 70" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>${plab(170,60,t,PC)}`,'0 0 240 120');}
+
+/* ===== 第2～8話 ===== */
+const FR={90:'4 分之 1',180:'2 分之 1',60:'6 分之 1',120:'3 分之 1',270:'4 分之 3',45:'8 分之 1',30:'12 分之 1'};
+const FV={90:1/4,180:1/2,60:1/6,120:1/3,270:3/4,45:1/8,30:1/12};
+const LAB_PARTS={
+ ep2:{title:'扇形實驗室',intro:'點不同的角度，看看扇形是一整個圓的幾分之幾。',opts:[90,180,120,60,270].map(d=>({k:d,l:d+'°'})),
+  draw:k=>sectorPic('半徑',k,'per').replace('半徑 公尺','半徑'),
+  note:k=>`${k}° 是一整圈 360° 的 <b>${FR[k]}</b>，所以黃色的弧長是圓周長的 <b>${FR[k]}</b>。<br>扇形的周長還要加上兩條<span style="color:#ff5c8a">紅色的半徑</span>！`,
+  ask:{q:'扇形的周長包含哪些？',o:['彎彎的弧 ＋ 兩條半徑','只有彎彎的弧','彎彎的弧 ＋ 一條半徑'],a:0,good:'答對了！扇形就像一片披薩：外面那圈彎彎的邊，加上兩條直直的切痕。'}},
+ ep3:{title:'切魔法陣實驗室',intro:'把魔法陣切成很多片，一片朝上、一片朝下排好，看看變成什麼形狀。',opts:[4,8,16,32].map(n=>({k:n,l:'切 '+n+' 片'})),
+  draw:n=>slicePic(n),
+  note:n=>n<16?'還有一點波浪⋯⋯再切細一點看看！':'切得越細，越像一個<b>長方形</b>：<br>長 ＝ 圓周長的一半 ＝ <b>半徑 × 3.14</b><br>寬 ＝ <b>半徑</b>',
+  ask:{q:'長方形面積 ＝ 長 × 寬，所以圓面積 ＝ ？',o:['半徑 × 半徑 × 3.14','直徑 × 3.14','半徑 × 3.14'],a:0,good:'答對了！長（半徑 × 3.14）乘上寬（半徑），就是半徑 × 半徑 × 3.14。'}},
+ ep4:{title:'封印陣實驗室',intro:'一步一步看，塗色的部分是怎麼來的。',opts:[{k:1,l:'① 整個正方形'},{k:2,l:'② 挖掉的圓'},{k:3,l:'③ 剩下的'}],
+  draw:k=>sv(k===1?`<rect x="55" y="15" width="110" height="110" fill="${PF}" stroke="${INK}" stroke-width="3"/>`:k===2?`<rect x="55" y="15" width="110" height="110" fill="#fff" stroke="#bbb" stroke-width="2" stroke-dasharray="4 4"/><circle cx="110" cy="70" r="55" fill="#ffd0da" stroke="${PL}" stroke-width="3"/>`:`<rect x="55" y="15" width="110" height="110" fill="${PF}" stroke="${INK}" stroke-width="3"/><circle cx="110" cy="70" r="55" fill="#fff" stroke="${PC}" stroke-width="3"/>`,'0 0 220 140'),
+  note:k=>k===1?'先算<b>整個正方形</b>：邊長 × 邊長。':k===2?'再算要<b>挖掉的圓</b>：半徑 × 半徑 × 3.14。':'塗色部分 ＝ <b>正方形 − 圓</b>。看起來很難的圖形，其實是「大的減掉小的」！',
+  ask:{q:'塗色部分的面積怎麼算？',o:['正方形 − 圓','正方形 ＋ 圓','圓 − 正方形'],a:0,good:'答對了！先找「整個」，再減掉「不要的」。'}},
+ ep5:{title:'鎖鏈實驗室',intro:'毛球獸被拴在高塔的牆角（高塔長 6 公尺、寬 4 公尺）。換不同長度的鎖鏈，看牠能走到哪裡。',opts:[3,5,8].map(L=>({k:L,l:'鎖鏈 '+L+' 公尺'})),
+  draw:L=>barnPic(6,4,L,'corner'),
+  note:L=>L<=4?'高塔擋住了 1/4，毛球獸只能走 <b>4 分之 3 個圓</b>。':L<=6?'鎖鏈比 4 公尺那面牆長！多出來的鎖鏈會<b>繞過牆角</b>，多出一小塊 <b>4 分之 1 圓</b>。':'鎖鏈比兩面牆都長，兩個牆角都會<b>各多出一小塊 4 分之 1 圓</b>。小圓的半徑 ＝ 鎖鏈長 − 牆長。',
+  ask:{q:'鎖鏈比牆還長的時候，多出來的鎖鏈會怎樣？',o:['繞過牆角，再多畫出一小塊 4 分之 1 圓','直接不見','穿過高塔'],a:0,good:'答對了！小圓的半徑就是「鎖鏈 − 牆」剩下的長度。'}},
+ ep6:{title:'掃帚競速場',intro:'三支掃帚一起起飛。點時間，看看各飛了多遠。',opts:[1,2,3].map(t=>({k:t,l:'飛 '+t+' 分鐘'})),
+  draw:t=>routePic([{n:'星夏',lab:`${300*t} 公尺`,w:300*t*.17,c:PC},{n:'夜璃',lab:`${350*t} 公尺`,w:350*t*.17,c:PL},{n:'噗噗',lab:`${200*t} 公尺`,w:200*t*.17,c:'#3fb27f'}]),
+  note:t=>`飛 ${t} 分鐘：星夏 ${300*t}、夜璃 ${350*t}、噗噗 ${200*t} 公尺。<br>不管飛幾分鐘，<b>每 1 分鐘</b>夜璃都飛 350 公尺、星夏 300 公尺。<br>「每 1 分鐘飛多遠」就叫做<b>分速</b>。`,
+  ask:{q:'要比誰飛得比較快，應該看什麼？',o:['同樣的時間裡，誰飛得比較遠','誰的掃帚比較大','誰比較早出發'],a:0,good:'答對了！時間一樣時，飛得越遠就越快；也可以比「每分鐘飛幾公尺」。'}},
+ ep7:{title:'時間格子',intro:'露米娜老師用每分鐘 80 公尺的速度走路。每一格代表走 1 分鐘。',opts:[3,5,8].map(t=>({k:t,l:t+' 分鐘'})),
+  draw:t=>sv([...Array(8)].map((_,i)=>`<rect x="${8+i*26}" y="20" width="24" height="40" rx="5" fill="${i<t?PF:'#f4f4f4'}" stroke="${i<t?PC:'#ccc'}" stroke-width="2"/><text x="${20+i*26}" y="45" font-size="10" text-anchor="middle" font-weight="800" fill="${i<t?PC:'#bbb'}">80</text>`).join('')+`<text x="110" y="84" text-anchor="middle" font-size="14" font-weight="900" fill="${PL}">${t} 格 × 80 ＝ ${t*80} 公尺</text>`,'0 0 220 96'),
+  note:t=>`走 ${t} 分鐘，就是 ${t} 格，每格 80 公尺：<b>距離 ＝ 速率 × 時間</b>。<br>反過來，要走 ${t*80} 公尺，就是問「要幾格？」：${t*80} ÷ 80 ＝ ${t}，<b>時間 ＝ 距離 ÷ 速率</b>。`,
+  ask:{q:'知道距離和速率，要求時間（要幾格），要用？',o:['距離 ÷ 速率','距離 × 速率','速率 ÷ 距離'],a:0,good:'答對了！三個公式其實是同一張格子圖。'}},
+ ep8:{title:'換算水晶',intro:'時速、分速、秒速，其實是用不同的「時間單位」來說同一個速度。',opts:[{k:1,l:'1 小時'},{k:2,l:'1 分鐘'},{k:3,l:'1 公里'}],
+  draw:k=>k===1?sv([...Array(60)].map((_,i)=>`<rect x="${6+(i%15)*14}" y="${10+Math.floor(i/15)*16}" width="12" height="13" rx="3" fill="${PF}" stroke="${PC}" stroke-width="1.2"/>`).join('')+`<text x="110" y="92" text-anchor="middle" font-size="14" font-weight="900" fill="${PL}">1 小時 ＝ 60 個 1 分鐘</text>`,'0 0 220 100'):k===2?sv([...Array(60)].map((_,i)=>`<circle cx="${12+(i%15)*13.5}" cy="${16+Math.floor(i/15)*15}" r="5.5" fill="#ffe7a3" stroke="#e0a400" stroke-width="1.2"/>`).join('')+`<text x="110" y="92" text-anchor="middle" font-size="14" font-weight="900" fill="${PL}">1 分鐘 ＝ 60 個 1 秒</text>`,'0 0 220 100'):sv(`<path d="M10 40H210" stroke="${PC}" stroke-width="8" stroke-linecap="round"/>${[...Array(11)].map((_,i)=>`<path d="M${10+i*20} 30v20" stroke="${INK}" stroke-width="2"/>`).join('')}<text x="110" y="80" text-anchor="middle" font-size="14" font-weight="900" fill="${PL}">1 公里 ＝ 1000 公尺</text>`,'0 0 220 96'),
+  note:k=>k===1?'分速換時速：1 小時有 60 個 1 分鐘，所以 <b>× 60</b>。時速換分速就 <b>÷ 60</b>。':k===2?'秒速換分速：1 分鐘有 60 秒，所以 <b>× 60</b>。':'公尺和公里也要注意：<b>1 公里 ＝ 1000 公尺</b>。',
+  ask:{q:'分速 200 公尺，換成時速是多少公尺？',o:['200 × 60 ＝ 12000 公尺','200 ÷ 60','200 × 1000'],a:0,good:'答對了！12000 公尺也就是 12 公里，所以時速 12 公里。'}}
+};
+function slicePic(n){const R=36,cx=50,cy=60;let g='';const col=['#ff9fb8','#b9a2ff'];
+ for(let i=0;i<n;i++){const a0=i*2*Math.PI/n-Math.PI/2,a1=a0+2*Math.PI/n;g+=`<path d="M${cx} ${cy}L${P(cx,cy,R,a0)}A${R} ${R} 0 0 1 ${P(cx,cy,R,a1)}Z" fill="${col[i%2]}" stroke="#fff" stroke-width="${n>16?.4:1}"/>`;}
+ g+=`<path d="M96 60h14" stroke="${INK}" stroke-width="3"/><path d="M110 60l-6 -5v10z" fill="${INK}"/>`;
+ const b=Math.PI*R/(n/2),x0=122,y0=42;
+ for(let i=0;i<n;i++){const up=i%2===0,x=x0+i*b/2;
+  if(up)g+=`<path d="M${x+b/2} ${y0+R} L${x} ${y0} Q${x+b/2} ${y0-b*.25} ${x+b} ${y0}Z" fill="${col[i%2]}" stroke="#fff" stroke-width="${n>16?.4:1}"/>`;
+  else g+=`<path d="M${x+b/2} ${y0} L${x} ${y0+R} Q${x+b/2} ${y0+R+b*.25} ${x+b} ${y0+R}Z" fill="${col[i%2]}" stroke="#fff" stroke-width="${n>16?.4:1}"/>`;}
+ const w=Math.PI*R+b/2;g+=`<path d="M${x0} ${y0+R+14}H${x0+w}" stroke="${PL}" stroke-width="2"/><text x="${x0+w/2}" y="${y0+R+28}" text-anchor="middle" font-size="10" font-weight="900" fill="${PL}">長：半徑 × 3.14</text><path d="M${x0+w+8} ${y0}V${y0+R}" stroke="${PC}" stroke-width="2"/><text x="${x0+w+12}" y="${y0+R/2+4}" font-size="10" font-weight="900" fill="${PC}">寬：半徑</text>`;
+ return sv(g,'0 0 300 120');}
+
+const mk=(who,teach,gen)=>({who,teach,gen});
+const st=(q,o,h)=>({q,o,a:0,h});
+/* ---------- 第2話 扇形舞台大作戰 ---------- */
+const EP2={id:2,title:'扇形舞台大作戰',sub:'扇形周長・複合圖形周長',
+ open:[
+  {bg:'city',cap:'演唱會結束的第二天。',c:[['h','happy','',30],['p','happy','',74]],b:[['h','昨天的演出好成功！'],['p','門口來了一封挑戰信噗！']]},
+  {bg:'night',c:[['r','cool','',55]],b:[['r','下一場比賽，看誰先蓋好「扇形舞台」。扇形可不是圓喔，妳的 3.14 咒語不夠用了。']]},
+  {bg:'magic',c:[['h','worry','',30],['l','calm','',72]],b:[['h','扇形⋯⋯就是像一片披薩的形狀嗎？'],['l','沒錯。扇形是從圓裡切下來的一塊。看它切了多大的角，就知道它是圓的幾分之幾。']]}],
+ lab:LAB_PARTS.ep2,
+ mid:[{bg:'magic',fx:'sparkle',c:[['l','smile','staff',50]],b:[['l','記住：弧長 ＝ 圓周長 × 幾分之幾。扇形的周長，還要再加上兩條半徑。']]}],
+ card:{title:'第二章咒語：扇形周長',lines:['<b>看角度</b>：圓心角是 360° 的幾分之幾？（90° 是 4 分之 1）','<b>算弧長</b>：直徑 × 3.14 × 幾分之幾','<b>別忘了</b>：扇形周長 ＝ 弧長 ＋ 2 條半徑']},
+ missions:[
+  mk('p','扇形舞台的弧，就是彎彎的那一條邊噗。90° 是整個圓 360° 的 4 分之 1，所以弧長是整個圓周長的 4 分之 1。先用「直徑 × 3.14」算整圈，再 ÷ 4 噗！',()=>{const r=pick([4,6,8,10]);const a=fix(r*2*3.14/4);return {t:`扇形舞台的半徑是 ${r} 公尺，圓心角是 90°。沿著彎彎的弧掛一條燈串，要多長？`,pic:sectorPic(r,90,'arc'),
+   steps:[st('90° 是整個圓的幾分之幾？',['4 分之 1','2 分之 1','3 分之 1'],'噗噗：一整圈是 360°，360 ÷ 90 ＝ 4，所以是 4 分之 1 噗！'),st('整個圓的圓周長是？',[`${r*2} × 3.14`,`${r} × 3.14`,`${r} × ${r} × 3.14`],'噗噗：半徑 × 2 變成直徑，再 × 3.14 噗！'),st('弧長是？',[`${r*2} × 3.14 ÷ 4`,`${r*2} × 3.14 × 4`,`${r*2} × 3.14`],'噗噗：弧只有整圈的 4 分之 1，所以 ÷ 4 噗！')],
+   ans:a,unit:'公尺',why:`${r*2} × 3.14 ÷ 4 ＝ ${a}`};}),
+  mk('l','這次要算整個扇形的「周長」。拿手指沿著扇形的邊描一圈：彎彎的弧走完，還有兩條直直的半徑。很多人只算了弧，就以為做完了——別落入陷阱。',()=>{const r=pick([4,6,8,10]);const arc=fix(r*2*3.14/4);return {t:`半徑 ${r} 公尺、圓心角 90° 的扇形舞台，整個邊框（周長）要多長？`,pic:sectorPic(r,90,'per'),
+   steps:[st('扇形的周長包含哪些？',['弧 ＋ 2 條半徑','只有弧','弧 ＋ 1 條半徑'],'露米娜老師：描一圈看看——弧走完，還要沿著兩條半徑回到起點。'),st('弧長是多少？',[`${r*2} × 3.14 ÷ 4 ＝ ${arc}`,`${r*2} × 3.14 ＝ ${fix(r*2*3.14)}`,`${r} × 3.14 ÷ 4`],'露米娜老師：90° 是 4 分之 1 圈，用整圈 ÷ 4。'),st('周長是？',[`${arc} ＋ ${r} × 2`,`${arc} ＋ ${r}`,`${arc} × 2`],'露米娜老師：兩條半徑，就是加上半徑 × 2。')],
+   ans:fix(arc+2*r),unit:'公尺',why:`${arc} ＋ ${r} × 2 ＝ ${fix(arc+2*r)}`};}),
+  mk('p','角度變了也不怕噗！先看圓心角是 360° 的幾分之幾：60° 是 6 分之 1、120° 是 3 分之 1。弧長算完，一樣要加上兩條半徑噗！',()=>{const deg=pick([60,120]),r=pick([3,6,9]);const arc=fix(r*2*3.14*FV[deg]);return {t:`半徑 ${r} 公尺、圓心角 ${deg}° 的扇形舞台，周長是多少公尺？`,pic:sectorPic(r,deg,'per'),
+   steps:[st(`${deg}° 是整個圓的幾分之幾？`,[FR[deg],deg===60?'3 分之 1':'6 分之 1','2 分之 1'],`噗噗：360 ÷ ${deg} ＝ ${360/deg}，所以是 ${FR[deg]} 噗！`),st('周長怎麼算？',[`${r*2} × 3.14 ÷ ${360/deg} ＋ ${r} × 2`,`${r*2} × 3.14 ÷ ${360/deg}`,`${r*2} × 3.14 ＋ ${r} × 2`],'噗噗：弧長＋兩條半徑噗！')],
+   ans:fix(arc+2*r),unit:'公尺',why:`${r*2} × 3.14 ÷ ${360/deg} ＝ ${arc}，${arc} ＋ ${r*2} ＝ ${fix(arc+2*r)}`};}),
+  mk('l','這座操場兩邊是半圓，中間是長方形。把兩個半圓合起來，剛好是一整個圓。所以周長 ＝ 一個圓的圓周長 ＋ 上下兩條直線。中間那兩條虛線在操場裡面，不要算進去。',()=>{const L=pick([40,50,60,80]),d=pick([20,30,40]);return {t:`魔法操場的形狀像跑道：中間長方形長 ${L} 公尺，兩端是直徑 ${d} 公尺的半圓。繞操場跑一圈是多少公尺？`,pic:trackPic(L,d),
+   steps:[st('兩個半圓合起來是？',['一個完整的圓','兩個圓','半個圓'],'露米娜老師：兩個一樣大的半圓拼起來，就是一個圓。'),st('跑一圈的長度是？',[`${d} × 3.14 ＋ ${L} × 2`,`${d} × 3.14 ＋ ${L}`,`${d} × 3.14 × 2 ＋ ${L} × 2`],'露米娜老師：一個圓的圓周長，加上上下兩條直線。')],
+   ans:fix(d*3.14+2*L),unit:'公尺',why:`${d} × 3.14 ＝ ${fix(d*3.14)}，${fix(d*3.14)} ＋ ${L} × 2 ＝ ${fix(d*3.14+2*L)}`};}),
+  mk('p','夜璃的葉子形徽章，是由兩條 4 分之 1 圓的弧圍成的噗！每條弧的半徑都是正方形的邊長。兩條 4 分之 1 弧加起來，就是 2 分之 1 個圓周長噗！',()=>{const a=pick([4,6,8,10]);return {t:`夜璃的葉子形徽章：在邊長 ${a} 公分的正方形裡，畫兩條 4 分之 1 圓的弧（半徑都是 ${a} 公分）。葉子的周長是多少公分？`,pic:squareArcs(a,'leafper').replace('公尺','公分'),
+   steps:[st('葉子的邊是由什麼組成的？',['兩條 4 分之 1 圓的弧','一整個圓','正方形的四條邊'],'噗噗：看紫色和粉紅色的兩條彎線，各是一個 4 分之 1 圓的弧噗！'),st('兩條 4 分之 1 弧，合起來是？',[`${a*2} × 3.14 ÷ 2`,`${a*2} × 3.14 ÷ 4`,`${a*2} × 3.14`],'噗噗：4 分之 1 ＋ 4 分之 1 ＝ 2 分之 1，所以是半個圓周長噗！')],
+   ans:fix(a*2*3.14/2),unit:'公分',why:`${a*2} × 3.14 ÷ 2 ＝ ${fix(a*2*3.14/2)}`};})],
+ between:[
+  [{bg:'stage',c:[['h','happy','fist',30],['p','happy','',74]],b:[['h','弧的燈串掛好了！'],['p','可是舞台邊框還沒圍好噗⋯⋯']]}],
+  [{bg:'stage',c:[['r','cool','',62],['h','surprise','',24]],b:[['r','我們的扇形舞台角度不一樣，妳還會算嗎？']]}],
+  [{bg:'sky',c:[['l','calm','',30],['h','think','',72]],b:[['l','比賽前要先暖身。去魔法操場跑一圈吧。'],['h','操場兩邊彎彎的⋯⋯']]}],
+  [{bg:'night',c:[['r','smile','',62],['p','surprise','',22]],b:[['r','最後一題：我的葉子形徽章，邊框有多長？']]}]],
+ end:[{bg:'stage',fx:'sparkle',c:[['h','laugh','fist',35],['r','worry','',72]],b:[['h','扇形舞台完成！'],['r','⋯⋯這次算妳贏。']]},
+  {bg:'magic',c:[['l','smile','staff',50]],b:[['l','做得好。下一個課題：魔法陣能保護的「範圍」有多大。']]},
+  {bg:'night',cap:'第二話　完',c:[['p','happy','',50]],b:[['p','下一話：切開魔法陣噗！']]}]};
+/* ---------- 第3話 切開魔法陣 ---------- */
+const EP3={id:3,title:'切開魔法陣',sub:'圓面積',
+ open:[
+  {bg:'magic',cap:'魔法王國的結界出現了裂痕。',c:[['l','worry','',50]],b:[['l','結界的魔力不夠了。我們要知道魔法陣能保護「多大的地方」，才能補足魔力。']]},
+  {bg:'magic',c:[['h','think','',30],['p','smile','',74]],b:[['h','「多大的地方」⋯⋯就是面積？'],['p','可是圓圓的，要怎麼算面積噗？']]},
+  {bg:'magic',fx:'circle',c:[['l','calm','staff',40]],b:[['l','把它切開，重新排一排。']]}],
+ lab:LAB_PARTS.ep3,
+ mid:[{bg:'magic',fx:'sparkle',c:[['h','surprise','',30],['l','smile','',72]],b:[['h','圓竟然可以變成長方形！'],['l','所以圓面積 ＝ 半徑 × 半徑 × 3.14。注意，這次用的是「半徑」。']]}],
+ card:{title:'第三章咒語：圓面積',lines:['<b>找半徑</b>：給直徑的話，先 ÷ 2','<b>算</b>：圓面積 ＝ 半徑 × 半徑 × 3.14','<b>分清楚</b>：周長是「繞一圈的繩子」，面積是「塗滿的油漆」，單位是平方公尺']},
+ missions:[
+  mk('p','圓面積的咒語是「半徑 × 半徑 × 3.14」噗！記得面積的單位是「平方公尺」，因為是塗滿一整片的大小噗！',()=>{const r=pick([3,4,5,10]);return {t:`結界魔法陣的半徑是 ${r} 公尺，它能保護多大的面積？`,pic:circlePic('r',r),
+   steps:[st('題目給的是？',['半徑','直徑','圓周長'],'噗噗：紅線從正中間到邊邊，是半徑噗！'),st('圓面積怎麼算？',[`${r} × ${r} × 3.14`,`${r} × 2 × 3.14`,`${r} × 3.14`],'噗噗：面積是「半徑 × 半徑 × 3.14」，不是周長的「直徑 × 3.14」噗！')],
+   ans:fix(r*r*3.14),unit:'平方公尺',why:`${r} × ${r} × 3.14 ＝ ${fix(r*r*3.14)}`};}),
+  mk('l','這次設計圖給的是直徑。面積的咒語要用「半徑」，所以要先把直徑 ÷ 2。這是最多人掉進去的陷阱。',()=>{const d=pick([4,6,8,10,12]);const r=d/2;return {t:`另一座魔法陣的直徑是 ${d} 公尺，面積是多少平方公尺？`,pic:circlePic('d',d),
+   steps:[st('題目給的是？',['直徑','半徑','圓周長'],'露米娜老師：紅線穿過正中間，從這邊到那邊，是直徑。'),st('半徑是多少？',[`${r} 公尺`,`${d} 公尺`,`${d*2} 公尺`],'露米娜老師：半徑是直徑的一半，÷ 2。'),st('面積怎麼算？',[`${r} × ${r} × 3.14`,`${d} × ${d} × 3.14`,`${d} × 3.14`],'露米娜老師：用半徑 × 半徑 × 3.14。')],
+   ans:fix(r*r*3.14),unit:'平方公尺',why:`${d} ÷ 2 ＝ ${r}，${r} × ${r} × 3.14 ＝ ${fix(r*r*3.14)}`};}),
+  mk('p','半圓形的舞台地板，面積就是整個圓的一半噗！先算整個圓，再 ÷ 2。半徑是直徑的一半，不要忘記噗！',()=>{const d=pick([4,8,10,12]);const r=d/2;return {t:`半圓形舞台的直徑是 ${d} 公尺。要鋪滿舞台地板，面積是多少平方公尺？`,pic:halfAreaPic(d),
+   steps:[st('半徑是多少？',[`${r} 公尺`,`${d} 公尺`,`${d*2} 公尺`],'噗噗：直徑 ÷ 2 噗！'),st('半圓面積怎麼算？',[`${r} × ${r} × 3.14 ÷ 2`,`${r} × ${r} × 3.14`,`${d} × 3.14 ÷ 2`],'噗噗：整個圓的面積，再 ÷ 2 噗！')],
+   ans:fix(r*r*3.14/2),unit:'平方公尺',why:`${r} × ${r} × 3.14 ÷ 2 ＝ ${fix(r*r*3.14/2)}`};}),
+  mk('l','只知道一圈有多長的話，要先把半徑找出來：一圈 ÷ 3.14 ＝ 直徑，直徑 ÷ 2 ＝ 半徑。找到半徑，才能算面積。',()=>{const r=pick([2,3,5,10]);const c=fix(r*2*3.14);return {t:`魔法陣的邊線一圈是 ${c} 公尺，它的面積是多少平方公尺？`,pic:ringPic(c),
+   steps:[st('直徑是多少？',[`${c} ÷ 3.14 ＝ ${r*2}`,`${c} × 3.14`,`${c} ÷ 2`],'露米娜老師：一圈 ÷ 3.14 會回到直徑。'),st('半徑是多少？',[`${r} 公尺`,`${r*2} 公尺`,`${r*4} 公尺`],'露米娜老師：直徑 ÷ 2。'),st('面積是？',[`${r} × ${r} × 3.14`,`${r*2} × ${r*2} × 3.14`,`${c} × 3.14`],'露米娜老師：半徑 × 半徑 × 3.14。')],
+   ans:fix(r*r*3.14),unit:'平方公尺',why:`${c} ÷ 3.14 ＝ ${r*2}，半徑 ${r}，${r} × ${r} × 3.14 ＝ ${fix(r*r*3.14)}`};}),
+  mk('p','夜璃說兩個小披薩比較多？要比較的是「面積」噗！大披薩算一個，小披薩算一個再 × 2，最後相減，就知道差多少噗！',()=>{const [D,d]=pick([[30,20],[40,30],[20,10]]);const big=fix((D/2)**2*3.14),sm=fix((d/2)**2*3.14*2);return {t:`慶功宴上：1 個直徑 ${D} 公分的大披薩，和 2 個直徑 ${d} 公分的小披薩，哪一種比較多？多幾平方公分？（輸入多出來的面積）`,pic:pizzaPic(D,d),
+   steps:[st('大披薩的面積是？',[`${D/2} × ${D/2} × 3.14 ＝ ${big}`,`${D} × ${D} × 3.14`,`${D} × 3.14`],'噗噗：直徑先 ÷ 2 變半徑噗！'),st('2 個小披薩的面積是？',[`${d/2} × ${d/2} × 3.14 × 2 ＝ ${sm}`,`${d/2} × ${d/2} × 3.14`,`${d} × ${d} × 3.14 × 2`],'噗噗：一個小披薩算完，再 × 2 噗！')],
+   ans:fix(Math.abs(big-sm)),unit:'平方公分',why:`大披薩 ${big}，2 個小披薩 ${sm}，${big>sm?'大披薩':'小披薩'}比較多，多了 ${fix(Math.abs(big-sm))}`};})],
+ between:[
+  [{bg:'magic',c:[['h','happy','',30],['p','happy','',74]],b:[['h','第一座結界補好了！'],['p','下一座的設計圖寫的是直徑噗⋯⋯']]}],
+  [{bg:'stage',c:[['p','smile','',30],['h','think','',72]],b:[['p','觀眾席前面的半圓形舞台，地板要鋪新的地毯噗！'],['h','半圓的話⋯⋯']]}],
+  [{bg:'magic',c:[['l','calm','staff',50]],b:[['l','最後一座古老的魔法陣，只留下邊線有多長的紀錄。']]}],
+  [{bg:'city',c:[['r','smile','',62],['h','surprise','',24]],b:[['r','慶功宴的披薩，我們要兩個小的，妳拿那個大的就好——比較少喔。'],['h','真的嗎？']]}]],
+ end:[{bg:'city',fx:'sparkle',c:[['h','laugh','fist',30],['r','worry','',72]],b:[['h','大披薩比較多！'],['r','我⋯⋯我只是在測試妳。']]},
+  {bg:'magic',c:[['l','smile','staff',50]],b:[['l','結界修好了。不過，有些封印陣的形狀更奇怪⋯⋯']]},
+  {bg:'night',cap:'第三話　完',c:[['p','happy','',50]],b:[['p','下一話：封印陣的空隙噗！']]}]};
+/* ---------- 第4話 封印陣的空隙 ---------- */
+const EP4={id:4,title:'封印陣的空隙',sub:'扇形面積・塗色部分面積',
+ open:[
+  {bg:'dungeon',cap:'地下神殿的深處。',c:[['l','calm','staff',30],['h','worry','',72]],b:[['l','古老的封印陣出現了「空隙」，要用魔力填滿才行。'],['h','空隙的形狀好奇怪⋯⋯']]},
+  {bg:'dungeon',c:[['p','smile','',50]],b:[['p','奇怪的形狀，通常都是「大的減掉小的」噗！']]}],
+ lab:LAB_PARTS.ep4,
+ mid:[{bg:'dungeon',fx:'sparkle',c:[['l','smile','',50]],b:[['l','扇形面積也一樣：圓面積 × 幾分之幾。看到奇怪的圖形，先找「整個」，再減掉「不要的」。']]}],
+ card:{title:'第四章咒語：塗色部分',lines:['<b>扇形面積</b> ＝ 半徑 × 半徑 × 3.14 × 幾分之幾','<b>找整體</b>：塗色部分在哪個大圖形裡？','<b>減掉</b>：塗色 ＝ 大的 − 不要的（有時要再 × 2）']},
+ missions:[
+  mk('p','扇形面積，就是整個圓面積的幾分之幾噗！90° 是 4 分之 1，所以先算「半徑 × 半徑 × 3.14」，再 ÷ 4 噗！',()=>{const r=pick([2,4,6,10]);return {t:`扇形封印的半徑是 ${r} 公尺，圓心角 90°。它的面積是多少平方公尺？`,pic:sectorPic(r,90,'area'),
+   steps:[st('90° 是圓的幾分之幾？',['4 分之 1','2 分之 1','3 分之 1'],'噗噗：360 ÷ 90 ＝ 4 噗！'),st('面積怎麼算？',[`${r} × ${r} × 3.14 ÷ 4`,`${r*2} × 3.14 ÷ 4`,`${r} × ${r} × 3.14`],'噗噗：圓面積 ÷ 4 噗！小心不要用到周長的咒語。')],
+   ans:fix(r*r*3.14/4),unit:'平方公尺',why:`${r} × ${r} × 3.14 ÷ 4 ＝ ${fix(r*r*3.14/4)}`};}),
+  mk('l','這個扇形的圓心角是 60° 或 120°。360° 裡有幾個 60°？有 6 個，所以 60° 是 6 分之 1；120° 是 3 分之 1。圓面積算好再除。',()=>{const deg=pick([60,120]),r=pick([3,6,9]);return {t:`扇形封印的半徑 ${r} 公尺、圓心角 ${deg}°，面積是多少平方公尺？`,pic:sectorPic(r,deg,'area'),
+   steps:[st(`${deg}° 是圓的幾分之幾？`,[FR[deg],deg===60?'3 分之 1':'6 分之 1','4 分之 1'],`露米娜老師：360 ÷ ${deg} ＝ ${360/deg}。`),st('面積怎麼算？',[`${r} × ${r} × 3.14 ÷ ${360/deg}`,`${r} × ${r} × 3.14 × ${360/deg}`,`${r*2} × 3.14 ÷ ${360/deg}`],'露米娜老師：圓面積 ÷ 份數。')],
+   ans:fix(r*r*3.14/(360/deg)),unit:'平方公尺',why:`${r} × ${r} × 3.14 ÷ ${360/deg} ＝ ${fix(r*r*3.14/(360/deg))}`};}),
+  mk('p','正方形裡面放了一個剛好塞滿的圓，塗色的是四個角落噗！整個正方形減掉圓，就是答案噗！圓的直徑剛好等於正方形的邊長，記得半徑要 ÷ 2 噗！',()=>{const a=pick([4,6,8,10,16]);const r=a/2;return {t:`封印陣是邊長 ${a} 公尺的正方形，中間有一個剛好塞滿的圓。四個角落的空隙（塗色部分）是多少平方公尺？`,pic:squareArcs(a,'circle'),
+   steps:[st('塗色部分怎麼算？',['正方形 − 圓','圓 − 正方形','正方形 ＋ 圓'],'噗噗：大的減掉不要的噗！'),st('正方形面積是？',[`${a} × ${a} ＝ ${a*a}`,`${a} × 4`,`${a} × ${a} × 3.14`],'噗噗：邊長 × 邊長噗！'),st('圓的面積是？',[`${r} × ${r} × 3.14 ＝ ${fix(r*r*3.14)}`,`${a} × ${a} × 3.14`,`${a} × 3.14`],'噗噗：圓的直徑 ＝ 正方形邊長，半徑是一半噗！')],
+   ans:fix(a*a-r*r*3.14),unit:'平方公尺',why:`${a*a} − ${fix(r*r*3.14)} ＝ ${fix(a*a-r*r*3.14)}`};}),
+  mk('l','這次挖掉的是一個 4 分之 1 圓，半徑剛好是正方形的邊長。塗色部分 ＝ 正方形 − 4 分之 1 圓。',()=>{const a=pick([2,4,6,10]);return {t:`邊長 ${a} 公尺的正方形石板，被挖掉一個半徑 ${a} 公尺的 4 分之 1 圓。剩下的塗色部分是多少平方公尺？`,pic:squareArcs(a,'corner'),
+   steps:[st('塗色部分怎麼算？',['正方形 − 4 分之 1 圓','正方形 − 整個圓','4 分之 1 圓 − 正方形'],'露米娜老師：白色的是挖掉的 4 分之 1 圓。'),st('4 分之 1 圓的面積是？',[`${a} × ${a} × 3.14 ÷ 4`,`${a/2} × ${a/2} × 3.14`,`${a} × ${a} × 3.14`],'露米娜老師：半徑就是邊長，圓面積 ÷ 4。')],
+   ans:fix(a*a-a*a*3.14/4),unit:'平方公尺',why:`${a*a} − ${fix(a*a*3.14/4)} ＝ ${fix(a*a-a*a*3.14/4)}`};}),
+  mk('p','最強的封印：葉子形噗！把葉子沿著正方形的對角線切開，會變成兩個一樣的小塊。一小塊 ＝ 4 分之 1 圓 − 三角形（正方形的一半），最後 × 2 噗！',()=>{const a=pick([2,4,6,8,10]);const q=fix(a*a*3.14/4),t=a*a/2;return {t:`邊長 ${a} 公分的正方形裡，兩個 4 分之 1 圓重疊出一片葉子。葉子（塗色部分）的面積是多少平方公分？`,pic:squareArcs(a,'leafarea').replace('公尺','公分'),
+   steps:[st('葉子的一半是？',['4 分之 1 圓 − 三角形','4 分之 1 圓 ＋ 三角形','正方形 − 三角形'],'噗噗：沿著對角線切開，一半是 4 分之 1 圓扣掉一個三角形噗！'),st('一半的面積是？',[`${q} − ${t}`,`${q} ＋ ${t}`,`${a*a} − ${q}`],`噗噗：4 分之 1 圓是 ${q}，三角形是正方形的一半 ${t} 噗！`),st('整片葉子是？',[`(${q} − ${t}) × 2`,`${q} − ${t}`,`(${q} − ${t}) × 4`],'噗噗：兩半合起來，× 2 噗！')],
+   ans:fix((q-t)*2),unit:'平方公分',why:`(${q} − ${t}) × 2 ＝ ${fix((q-t)*2)}`};})],
+ between:[
+  [{bg:'dungeon',c:[['h','happy','fist',30],['p','happy','',74]],b:[['h','第一道封印補好了！'],['p','下一道的角度不一樣噗！']]}],
+  [{bg:'dungeon',c:[['l','calm','',50]],b:[['l','前面是四個角落都有空隙的方形封印陣。']]}],
+  [{bg:'dungeon',c:[['p','surprise','',30],['h','think','',72]],b:[['p','這塊石板被咬掉一角噗！'],['h','咬掉的是⋯⋯4 分之 1 個圓？']]}],
+  [{bg:'night',c:[['r','cool','',62],['h','surprise','',24]],b:[['r','最深處的封印是葉子形。連我都解不開⋯⋯妳行嗎？']]}]],
+ end:[{bg:'dungeon',fx:'sparkle',c:[['h','laugh','fist',30],['r','smile','',72]],b:[['h','葉子封印也補好了！'],['r','⋯⋯哼，算妳厲害。']]},
+  {bg:'dungeon',c:[['g','worry','',50]],b:[['g','嗚嗚⋯⋯有人在嗎？']]},
+  {bg:'night',cap:'第四話　完',c:[['p','surprise','',50]],b:[['p','神殿外面好像有誰被拴住了噗！下一話見！']]}]};
+/* ---------- 第5話 被鎖住的守護獸 ---------- */
+const EP5={id:5,title:'被鎖住的守護獸',sub:'鎖鏈能走到的範圍',
+ open:[
+  {bg:'forest',cap:'神殿外的草原。',c:[['g','worry','',50]],b:[['g','我是守護獸毛球獸⋯⋯被鎖鏈拴在高塔的牆角，只能吃到附近的草。']]},
+  {bg:'forest',c:[['h','surprise','',30],['p','smile','',74]],b:[['h','好可憐！牠能走到的地方有多大？'],['p','鎖鏈拉直轉一圈，會畫出一個圓噗！可是高塔會擋住⋯⋯']]}],
+ lab:LAB_PARTS.ep5,
+ mid:[{bg:'forest',c:[['l','calm','staff',50]],b:[['l','先看被擋住多少：牆角擋掉 4 分之 1，剩 4 分之 3。鎖鏈比牆長，就繞過牆角，多一小塊 4 分之 1 圓。']]}],
+ card:{title:'第五章咒語：鎖鏈範圍',lines:['<b>畫出來</b>：鎖鏈拉直轉一圈，被牆擋住的地方去掉','<b>拴在牆角</b>：4 分之 3 個圓；<b>拴在牆中間</b>：2 分之 1 個圓','<b>鎖鏈比牆長</b>：繞過牆角，多一塊 4 分之 1 圓，半徑 ＝ 鎖鏈 − 牆']},
+ missions:[
+  mk('p','毛球獸被拴在高塔的牆角，高塔擋住了 4 分之 1 個圓，剩下 4 分之 3 個圓噗！所以面積 ＝ 鎖鏈 × 鎖鏈 × 3.14 × 4 分之 3。鎖鏈長就是半徑噗！',()=>{const L=pick([3,4]);return {t:`毛球獸被 ${L} 公尺的鎖鏈拴在高塔的牆角（高塔長 6 公尺、寬 5 公尺）。牠能走到的草地有多少平方公尺？`,pic:barnPic(6,5,L,'corner'),
+   steps:[st('牠能走的範圍是幾分之幾個圓？',['4 分之 3','2 分之 1','4 分之 1'],'噗噗：高塔擋住了一個角（4 分之 1），剩下 4 分之 3 噗！'),st('面積怎麼算？',[`${L} × ${L} × 3.14 × 3 ÷ 4`,`${L} × ${L} × 3.14`,`${L} × 2 × 3.14 × 3 ÷ 4`],'噗噗：鎖鏈長就是半徑，圓面積 × 4 分之 3 噗！')],
+   ans:fix(L*L*3.14*3/4),unit:'平方公尺',why:`${L} × ${L} × 3.14 × 3 ÷ 4 ＝ ${fix(L*L*3.14*3/4)}`};}),
+  mk('l','這次牠被拴在城牆的正中間。直直的牆擋住了一半，所以能走的範圍是 2 分之 1 個圓。',()=>{const L=pick([2,4,6]);return {t:`另一隻守護獸被 ${L} 公尺的鎖鏈拴在一道長長城牆的正中間。牠能走到的草地有多少平方公尺？`,pic:barnPic(18,3,L,'wall'),
+   steps:[st('能走的範圍是幾分之幾個圓？',['2 分之 1','4 分之 3','4 分之 1'],'露米娜老師：一道直直的牆，把圓切成一半。'),st('面積怎麼算？',[`${L} × ${L} × 3.14 ÷ 2`,`${L} × ${L} × 3.14`,`${L} × 3.14 ÷ 2`],'露米娜老師：圓面積 ÷ 2。')],
+   ans:fix(L*L*3.14/2),unit:'平方公尺',why:`${L} × ${L} × 3.14 ÷ 2 ＝ ${fix(L*L*3.14/2)}`};}),
+  mk('p','鎖鏈變長了，比高塔比較短的那面牆還長噗！牠走到牆角之後，鎖鏈還有剩，可以繞過去，多走一塊 4 分之 1 小圓。小圓的半徑 ＝ 鎖鏈 − 那面牆噗！',()=>{const L=pick([6,8]),h=4,w=10;const big=fix(L*L*3.14*3/4),s=fix((L-h)**2*3.14/4);return {t:`毛球獸的鎖鏈換成 ${L} 公尺，拴在高塔的牆角（高塔長 ${w} 公尺、寬 ${h} 公尺）。牠能走到的草地有多少平方公尺？`,pic:barnPic(w,h,L,'corner'),
+   steps:[st('大的部分是？',[`${L} 公尺為半徑的 4 分之 3 圓`,`${L} 公尺為半徑的整個圓`,`${L} 公尺為半徑的 2 分之 1 圓`],'噗噗：跟之前一樣，牆角擋住 4 分之 1 噗！'),st('繞過牆角的小圓，半徑是？',[`${L} − ${h} ＝ ${L-h}`,`${L} − ${w}`,`${L}`],`噗噗：走到 ${h} 公尺那面牆的盡頭，鎖鏈還剩 ${L-h} 公尺噗！`),st('全部的面積是？',[`${big} ＋ ${L-h} × ${L-h} × 3.14 ÷ 4`,`${big} ＋ ${L-h} × ${L-h} × 3.14`,`${big}`],'噗噗：大的 4 分之 3 圓，加上小的 4 分之 1 圓噗！')],
+   ans:fix(big+s),unit:'平方公尺',why:`${big} ＋ ${s} ＝ ${fix(big+s)}`};}),
+  mk('l','鎖鏈比兩面牆都長的時候，兩個牆角都能繞過去。大的 4 分之 3 圓，再加上兩塊小的 4 分之 1 圓，每塊的半徑都是「鎖鏈 − 那面牆」。',()=>{const [L,w,h]=pick([[8,6,5],[10,8,6],[12,10,8]]);const big=fix(L*L*3.14*3/4),s1=fix((L-w)**2*3.14/4),s2=fix((L-h)**2*3.14/4);return {t:`鎖鏈 ${L} 公尺，拴在高塔的牆角（高塔長 ${w} 公尺、寬 ${h} 公尺）。毛球獸能走到的草地有多少平方公尺？`,pic:barnPic(w,h,L,'corner'),
+   steps:[st('兩塊小圓的半徑分別是？',[`${L-w} 公尺和 ${L-h} 公尺`,`${w} 公尺和 ${h} 公尺`,`${L} 公尺和 ${L} 公尺`],'露米娜老師：鎖鏈 − 牆長，兩面牆各算一次。'),st('全部的面積怎麼算？',[`4 分之 3 大圓 ＋ 兩塊 4 分之 1 小圓`,`整個大圓`,`4 分之 3 大圓 − 兩塊小圓`],'露米娜老師：繞過牆角能走到的，都要加進去。')],
+   ans:fix(big+s1+s2),unit:'平方公尺',why:`${big} ＋ ${s1} ＋ ${s2} ＝ ${fix(big+s1+s2)}`};}),
+  mk('p','救出毛球獸後，把牠改拴在草原中間的木樁上，就能走一整個圓噗！整個圓 − 原本的 4 分之 3 圓，就是多出來的面積噗！其實就是多了 4 分之 1 個圓噗！',()=>{const L=pick([2,4,6]);return {t:`毛球獸改用 ${L} 公尺的鎖鏈，拴在草原正中間的木樁上。比起拴在牆角（4 分之 3 個圓），牠能走的範圍多了幾平方公尺？`,pic:barnPic(4,4,L,'post'),
+   steps:[st('拴在木樁上，能走的是？',['一整個圓','4 分之 3 個圓','2 分之 1 個圓'],'噗噗：沒有牆擋住了噗！'),st('多出來的是幾個圓？',['4 分之 1 個圓','2 分之 1 個圓','一整個圓'],'噗噗：1 − 4 分之 3 ＝ 4 分之 1 噗！')],
+   ans:fix(L*L*3.14/4),unit:'平方公尺',why:`${L} × ${L} × 3.14 ÷ 4 ＝ ${fix(L*L*3.14/4)}`};})],
+ between:[
+  [{bg:'forest',c:[['g','happy','',30],['h','smile','',72]],b:[['g','原來我能走這麼多地方！'],['h','還有一隻也被拴住了！']]}],
+  [{bg:'forest',c:[['p','happy','',50]],b:[['p','找到更長的鎖鏈了噗！讓毛球獸走遠一點！']]}],
+  [{bg:'forest',c:[['l','calm','',30],['g','smile','',72]],b:[['l','再換更長的。兩面牆都能繞過去了。']]}],
+  [{bg:'forest',c:[['h','happy','fist',30],['g','happy','',72]],b:[['h','我們把你搬到草原中間吧！'],['g','真的嗎！']]}]],
+ end:[{bg:'forest',fx:'sparkle',c:[['g','happy','',30],['h','laugh','fist',72]],b:[['g','謝謝妳！我要加入妳的魔導團！'],['h','歡迎！']]},
+  {bg:'sky',c:[['l','smile','staff',50]],b:[['l','圓的課程全部結束了。接下來是——速度。演唱會巡迴，要靠掃帚趕路。']]},
+  {bg:'sky',cap:'第五話　完',c:[['p','happy','',50]],b:[['p','下一話：飛行掃帚競速噗！']]}]};
+/* ---------- 第6話 飛行掃帚競速 ---------- */
+const EP6={id:6,title:'飛行掃帚競速',sub:'認識速率',
+ open:[
+  {bg:'sky',cap:'魔法王國年度掃帚大賽。',c:[['r','cool','',62],['h','happy','fist',24]],b:[['r','這次比賽，看誰的掃帚最快。'],['h','我一定不會輸！']]},
+  {bg:'sky',c:[['p','surprise','',30],['h','think','',72]],b:[['p','可是大家飛的時間都不一樣噗⋯⋯'],['h','那要怎麼比誰快？']]}],
+ lab:LAB_PARTS.ep6,
+ mid:[{bg:'sky',fx:'sparkle',c:[['l','smile','staff',50]],b:[['l','每 1 分鐘飛多遠，叫「分速」；每 1 小時叫「時速」；每 1 秒叫「秒速」。速率 ＝ 距離 ÷ 時間。']]}],
+ card:{title:'第六章咒語：速率',lines:['<b>速率</b> ＝ 距離 ÷ 時間（每一個時間單位走多遠）','<b>看單位</b>：每分鐘→分速、每小時→時速、每秒→秒速','<b>比快慢</b>：時間一樣比距離；距離一樣比時間；都不一樣就比速率']},
+ missions:[
+  mk('p','比快慢有個小祕訣：如果大家飛的「時間一樣」，飛得比較遠的就比較快噗！這題時間一樣，直接比距離就好噗！',()=>{const t=pick([3,4,5]),a=R(20,30)*10,b=a+R(2,6)*10;return {t:`飛 ${t} 分鐘：星夏飛了 ${a*t} 公尺，夜璃飛了 ${b*t} 公尺。夜璃的分速比星夏快多少公尺？`,pic:routePic([{n:'星夏',lab:`${t} 分鐘 ${a*t} 公尺`,w:a*t/8,c:PC},{n:'夜璃',lab:`${t} 分鐘 ${b*t} 公尺`,w:b*t/8,c:PL}]),
+   steps:[st('星夏的分速是？',[`${a*t} ÷ ${t} ＝ ${a}`,`${a*t} × ${t}`,`${t} ÷ ${a*t}`],'噗噗：分速就是「每 1 分鐘飛多遠」，距離 ÷ 時間噗！'),st('夜璃的分速是？',[`${b*t} ÷ ${t} ＝ ${b}`,`${b*t} × ${t}`,`${b*t} − ${t}`],'噗噗：一樣用距離 ÷ 時間噗！')],
+   ans:b-a,unit:'公尺',why:`${b} − ${a} ＝ ${b-a}`};}),
+  mk('l','速率 ＝ 距離 ÷ 時間。題目問「分速」，時間的單位就要是分鐘；算出來的答案是「每分鐘幾公尺」。',()=>{const v=pick([150,180,240,320]),t=pick([4,5,6,8]);return {t:`噗噗用 ${t} 分鐘飛了 ${v*t} 公尺。噗噗的分速是多少公尺？`,pic:routePic([{n:'噗噗',lab:`${t} 分鐘飛 ${v*t} 公尺`,w:180,c:'#3fb27f'}]),
+   steps:[st('速率怎麼算？',['距離 ÷ 時間','距離 × 時間','時間 ÷ 距離'],'露米娜老師：把距離平均分給每 1 分鐘。'),st('算式是？',[`${v*t} ÷ ${t}`,`${v*t} × ${t}`,`${t} ÷ ${v*t}`],'露米娜老師：總距離 ÷ 分鐘數。')],
+   ans:v,unit:'公尺',why:`${v*t} ÷ ${t} ＝ ${v}`};}),
+  mk('p','這次距離一樣、時間不一樣噗！要比誰快，就各自算出分速再比較，用比較快的減掉比較慢的噗！',()=>{const d=pick([600,1200,1800]),t1=pick([3,4]),t2=t1+pick([1,2]);const v1=d/t1,v2=d/t2;return {t:`都飛 ${d} 公尺：星夏用了 ${t1} 分鐘，毛球獸用了 ${t2} 分鐘。星夏的分速比毛球獸快多少公尺？`,pic:routePic([{n:'星夏',lab:`${d} 公尺・${t1} 分鐘`,w:180,c:PC},{n:'毛球獸',lab:`${d} 公尺・${t2} 分鐘`,w:180,c:'#e0a400'}]),
+   steps:[st('同樣距離，用的時間比較少的人？',['比較快','比較慢','一樣快'],'噗噗：花比較少時間就到，表示比較快噗！'),st('兩個人的分速是？',[`${d} ÷ ${t1} ＝ ${fix(v1)} 和 ${d} ÷ ${t2} ＝ ${fix(v2)}`,`${d} × ${t1} 和 ${d} × ${t2}`,`${t1} ÷ ${d} 和 ${t2} ÷ ${d}`],'噗噗：距離 ÷ 時間噗！')],
+   ans:fix(v1-v2),unit:'公尺',why:`${fix(v1)} − ${fix(v2)} ＝ ${fix(v1-v2)}`};}),
+  mk('l','長距離的旅程，通常用「時速」：每 1 小時走幾公里。一樣是距離 ÷ 時間，只是時間用小時、距離用公里。',()=>{const v=pick([45,60,72,80]),t=pick([2,3,4]);return {t:`魔法列車 ${t} 小時跑了 ${v*t} 公里。列車的時速是多少公里？`,pic:routePic([{n:'魔法列車',lab:`${t} 小時跑 ${v*t} 公里`,w:190,c:'#e8590c'}]),
+   steps:[st('時速是什麼意思？',['每 1 小時走多遠','每 1 分鐘走多遠','一共走多遠'],'露米娜老師：「時」就是小時。'),st('算式是？',[`${v*t} ÷ ${t}`,`${v*t} × ${t}`,`${v*t} ÷ 60`],'露米娜老師：距離 ÷ 小時數。')],
+   ans:v,unit:'公里',why:`${v*t} ÷ ${t} ＝ ${v}`};}),
+  mk('p','短跑用「秒速」：每 1 秒跑幾公尺噗！答案可能會有小數，慢慢除就好噗！',()=>{const [d,t]=pick([[100,16],[100,20],[50,8],[200,32]]);return {t:`偶像運動會的賽跑：夜璃跑 ${d} 公尺用了 ${t} 秒。夜璃的秒速是多少公尺？`,pic:routePic([{n:'夜璃',lab:`${d} 公尺・${t} 秒`,w:190,c:PL}]),
+   steps:[st('秒速怎麼算？',[`${d} ÷ ${t}`,`${t} ÷ ${d}`,`${d} × ${t}`],'噗噗：每 1 秒跑幾公尺，距離 ÷ 秒數噗！')],
+   ans:fix(d/t),unit:'公尺',why:`${d} ÷ ${t} ＝ ${fix(d/t)}`};})],
+ between:[
+  [{bg:'sky',c:[['h','worry','',30],['r','cool','',72]],b:[['h','可惡，第一回合輸了⋯⋯'],['r','因為我的掃帚比較快。']]}],
+  [{bg:'sky',c:[['p','happy','',50]],b:[['p','第二回合：大家都飛一樣遠，看誰花的時間最少噗！']]}],
+  [{bg:'city',c:[['l','calm','',50]],b:[['l','比賽之後要搭魔法列車去下一個城市。']]}],
+  [{bg:'stage',c:[['r','smile','',62],['h','happy','fist',24]],b:[['r','最後一項：偶像運動會的百米賽跑。'],['h','來吧！']]}]],
+ end:[{bg:'sky',fx:'sparkle',c:[['h','laugh','fist',30],['p','happy','',74]],b:[['h','我學會比快慢了！'],['p','時速、分速、秒速都會了噗！']]},
+  {bg:'dungeon',c:[['l','worry','',50]],b:[['l','不好了，演唱會的道具被搬進了地下城⋯⋯門很快就會關上。']]},
+  {bg:'dungeon',cap:'第六話　完',c:[['p','surprise','',50]],b:[['p','下一話：地下城大逃脫噗！']]}]};
+/* ---------- 第7話 地下城大逃脫 ---------- */
+const EP7={id:7,title:'地下城大逃脫',sub:'距離・時間・速率的關係',
+ open:[
+  {bg:'dungeon',cap:'地下城入口。',c:[['l','calm','staff',30],['h','worry','',72]],b:[['l','道具在地下城裡，大門只會開一段時間。'],['h','我們要算好時間才行！']]},
+  {bg:'dungeon',c:[['p','smile','',50]],b:[['p','距離、時間、速率，知道兩個就能算出第三個噗！']]}],
+ lab:LAB_PARTS.ep7,
+ mid:[{bg:'dungeon',fx:'sparkle',c:[['l','smile','staff',50]],b:[['l','距離 ＝ 速率 × 時間；時間 ＝ 距離 ÷ 速率；速率 ＝ 距離 ÷ 時間。不用背——畫格子就知道。']]}],
+ card:{title:'第七章咒語：知二求一',lines:['<b>圈出來</b>：題目給了哪兩個？（速率、時間、距離）','<b>看單位</b>：時速配小時、分速配分鐘，不一樣要先換','<b>選算法</b>：求距離用 ×；求時間或速率用 ÷']},
+ missions:[
+  mk('p','知道速率和時間，要求距離噗！畫成格子：每 1 分鐘一格，每格走「分速」那麼遠，有幾分鐘就有幾格，所以 距離 ＝ 速率 × 時間噗！',()=>{const v=pick([65,74,85,120]),t=pick([8,12,15,20]);return {t:`我們以分速 ${v} 公尺走進地下城，走了 ${t} 分鐘。一共走了幾公尺？`,pic:routePic([{n:'走進地下城',lab:`分速 ${v} 公尺・${t} 分鐘`,w:190,c:PC}]),
+   steps:[st('題目給了哪兩個？',['速率和時間','距離和時間','距離和速率'],'噗噗：分速是速率，走了幾分鐘是時間噗！'),st('距離怎麼算？',[`${v} × ${t}`,`${v} ÷ ${t}`,`${t} ÷ ${v}`],'噗噗：每分鐘走 '+v+' 公尺，走 '+t+' 分鐘，就是乘噗！')],
+   ans:v*t,unit:'公尺',why:`${v} × ${t} ＝ ${v*t}`};}),
+  mk('l','這次知道距離和速率，要求時間。就是問：「要幾格？」把總距離，用每一格的長度去分，所以用除法。',()=>{const v=pick([74,80,125,150]),t=pick([6,10,12,25]);return {t:`道具倉庫離入口 ${v*t} 公尺，我們的分速是 ${v} 公尺。要走幾分鐘才到？`,pic:routePic([{n:'到道具倉庫',lab:`${v*t} 公尺・分速 ${v}`,w:190,c:PC}]),
+   steps:[st('題目給了哪兩個？',['距離和速率','速率和時間','距離和時間'],'露米娜老師：幾公尺遠是距離，分速是速率。'),st('時間怎麼算？',[`${v*t} ÷ ${v}`,`${v*t} × ${v}`,`${v} ÷ ${v*t}`],'露米娜老師：總距離裡有幾個 '+v+' 公尺？用除法。')],
+   ans:t,unit:'分鐘',why:`${v*t} ÷ ${v} ＝ ${t}`};}),
+  mk('p','小心陷阱噗！速率是「時速」（每小時），時間卻給「分鐘」。單位要一樣才能算！先把分鐘換成小時：30 分鐘 ＝ 0.5 小時、15 分鐘 ＝ 0.25 小時、45 分鐘 ＝ 0.75 小時噗！',()=>{const v=pick([40,60,80]),[m,h]=pick([[30,.5],[15,.25],[45,.75]]);return {t:`毛球獸背著大家用時速 ${v} 公里狂奔了 ${m} 分鐘。一共跑了幾公里？`,pic:routePic([{n:'毛球獸',lab:`時速 ${v} 公里・${m} 分鐘`,w:190,c:'#e0a400'}]),
+   steps:[st('時速和分鐘，單位一樣嗎？',['不一樣，要先把分鐘換成小時','一樣，直接算','不用管單位'],'噗噗：時速是「每小時」，所以時間也要用小時噗！'),st(`${m} 分鐘是幾小時？`,[`${h} 小時`,`${m} 小時`,`${m/100} 小時`],`噗噗：1 小時 ＝ 60 分鐘，${m} ÷ 60 ＝ ${h} 噗！`),st('距離怎麼算？',[`${v} × ${h}`,`${v} × ${m}`,`${v} ÷ ${h}`],'噗噗：速率 × 時間噗！')],
+   ans:fix(v*h),unit:'公里',why:`${m} 分鐘 ＝ ${h} 小時，${v} × ${h} ＝ ${fix(v*h)}`};}),
+  mk('l','時間是 2.5 小時這種小數也沒關係。速率 ＝ 距離 ÷ 時間，照樣除就好。',()=>{const v=pick([40,60,80]),t=pick([1.5,2.5]);return {t:`地下河的魔法船 ${t} 小時開了 ${v*t} 公里。船的時速是多少公里？`,pic:routePic([{n:'魔法船',lab:`${t} 小時・${v*t} 公里`,w:190,c:'#1c7ed6'}]),
+   steps:[st('要求什麼？',['速率','距離','時間'],'露米娜老師：時速就是速率。'),st('算式是？',[`${v*t} ÷ ${t}`,`${v*t} × ${t}`,`${t} ÷ ${v*t}`],'露米娜老師：距離 ÷ 時間。')],
+   ans:v,unit:'公里',why:`${v*t} ÷ ${t} ＝ ${v}`};}),
+  mk('p','大門 '+'幾分鐘後就要關了噗！要在時間內跑完全部距離，至少要多快？就是 距離 ÷ 時間 噗！答案可能有小數，不要怕噗！',()=>{const [d,t]=pick([[1500,8],[1200,5],[2000,16],[900,4]]);return {t:`大門 ${t} 分鐘後就會關上，出口在 ${d} 公尺外。我們的分速至少要多少公尺，才能及時逃出去？`,pic:routePic([{n:'到出口',lab:`${d} 公尺・${t} 分鐘內`,w:190,c:PL}]),
+   steps:[st('題目給了哪兩個？',['距離和時間','速率和時間','距離和速率'],'噗噗：幾公尺是距離，幾分鐘是時間噗！'),st('算式是？',[`${d} ÷ ${t}`,`${d} × ${t}`,`${t} ÷ ${d}`],'噗噗：每分鐘至少要跑多遠，距離 ÷ 時間噗！')],
+   ans:fix(d/t),unit:'公尺',why:`${d} ÷ ${t} ＝ ${fix(d/t)}`};})],
+ between:[
+  [{bg:'dungeon',c:[['h','happy','',30],['p','smile','',74]],b:[['h','走到一半了！'],['p','道具倉庫還要再往裡面走噗！']]}],
+  [{bg:'dungeon',c:[['g','happy','',50]],b:[['g','我載大家衝過去！抓緊囉！']]}],
+  [{bg:'dungeon',c:[['l','calm','',50]],b:[['l','前面是地下河。搭魔法船吧。']]}],
+  [{bg:'dungeon',fx:'flash',c:[['h','surprise','',30],['r','worry','',72]],b:[['h','大門開始關了！'],['r','快！來不及了！']]}]],
+ end:[{bg:'sky',fx:'sparkle',c:[['h','laugh','fist',30],['r','smile','',72]],b:[['h','逃出來了！'],['r','⋯⋯謝謝妳，星夏。']]},
+  {bg:'city',c:[['l','smile','staff',50]],b:[['l','道具拿回來了。最後的舞台：橫跨整個王國的巡迴演唱會。']]},
+  {bg:'city',cap:'第七話　完',c:[['p','happy','',50]],b:[['p','下一話：巡迴演唱會，最終話噗！']]}]};
+/* ---------- 第8話 巡迴演唱會 ---------- */
+const EP8={id:8,title:'巡迴演唱會',sub:'時速・分速・秒速換算',
+ open:[
+  {bg:'city',cap:'巡迴演唱會開幕前夕。',c:[['h','happy','',30],['r','smile','',72]],b:[['h','流星團也一起巡迴嗎？'],['r','這次，我們是同一個舞台。']]},
+  {bg:'city',c:[['p','worry','',30],['l','calm','',72]],b:[['p','可是每個城市的速度表寫法都不一樣噗⋯⋯'],['l','時速、分速、秒速，只是換了時間單位。學會換算水晶就好。']]}],
+ lab:LAB_PARTS.ep8,
+ mid:[{bg:'city',fx:'sparkle',c:[['l','smile','staff',50]],b:[['l','秒→分→時，每一步都 × 60；反過來就 ÷ 60。公尺和公里差 1000 倍。']]}],
+ card:{title:'第八章咒語：速率換算',lines:['<b>變大單位</b>：秒速 → 分速 → 時速，每一步 × 60','<b>變小單位</b>：時速 → 分速 → 秒速，每一步 ÷ 60','<b>長度</b>：1 公里 ＝ 1000 公尺，最後檢查單位']},
+ missions:[
+  mk('p','分速換成時速噗！1 小時有 60 個 1 分鐘，所以每分鐘走的距離 × 60，就是每小時走的距離噗！最後題目要公里，記得 ÷ 1000 噗！',()=>{const v=pick([500,600,750,1000]);return {t:`巡迴巴士的分速是 ${v} 公尺。換成時速是幾公里？`,pic:routePic([{n:'巡迴巴士',lab:`分速 ${v} 公尺`,w:190,c:PC}]),
+   steps:[st('分速換時速要？',['× 60','÷ 60','× 1000'],'噗噗：1 小時有 60 分鐘，走 60 次噗！'),st(`${v} × 60 ＝ ${v*60} 公尺，是幾公里？`,[`${v*60/1000} 公里`,`${v*60} 公里`,`${v*60*1000} 公里`],'噗噗：1 公里 ＝ 1000 公尺，÷ 1000 噗！')],
+   ans:v*60/1000,unit:'公里',why:`${v} × 60 ＝ ${v*60} 公尺 ＝ ${v*60/1000} 公里`};}),
+  mk('l','秒速換分速。1 分鐘有 60 秒，每秒走的距離 × 60，就是每分鐘走的距離。',()=>{const v=pick([3,4,5,8,12]);return {t:`舞台上的光束飛行器，秒速 ${v} 公尺。換成分速是幾公尺？`,pic:routePic([{n:'光束飛行器',lab:`秒速 ${v} 公尺`,w:190,c:'#e0a400'}]),
+   steps:[st('秒速換分速要？',['× 60','÷ 60','× 100'],'露米娜老師：1 分鐘裡有 60 秒。')],
+   ans:v*60,unit:'公尺',why:`${v} × 60 ＝ ${v*60}`};}),
+  mk('p','時速換成分速，要反過來 ÷ 60 噗！時速是公里，題目要公尺的話，先 × 1000 變成公尺，再 ÷ 60 噗！',()=>{const v=pick([36,72,90,108]);return {t:`魔法列車的時速是 ${v} 公里。換成分速是幾公尺？`,pic:routePic([{n:'魔法列車',lab:`時速 ${v} 公里`,w:190,c:'#e8590c'}]),
+   steps:[st(`${v} 公里是幾公尺？`,[`${v*1000} 公尺`,`${v*100} 公尺`,`${v} 公尺`],'噗噗：× 1000 噗！'),st('時速換分速要？',[`${v*1000} ÷ 60`,`${v*1000} × 60`,`${v} ÷ 60`],'噗噗：1 小時走的，分成 60 份，就是 1 分鐘走的噗！')],
+   ans:v*1000/60,unit:'公尺',why:`${v} 公里 ＝ ${v*1000} 公尺，${v*1000} ÷ 60 ＝ ${v*1000/60}`};}),
+  mk('l','速率的單位不一樣，就不能直接比。把它們換成同一種單位，再比大小。這題把時速換成秒速：公里變公尺（× 1000），小時變秒（÷ 3600）。',()=>{const [h,s]=pick([[54,14],[72,22],[36,9]]);const hs=h*1000/3600;return {t:`夜璃的飛行器時速 ${h} 公里，星夏的飛行器秒速 ${s} 公尺。把夜璃的換成秒速是幾公尺？`,pic:routePic([{n:'夜璃',lab:`時速 ${h} 公里`,w:170,c:PL},{n:'星夏',lab:`秒速 ${s} 公尺`,w:170,c:PC}]),
+   steps:[st(`時速 ${h} 公里 ＝ 每小時 ${h*1000} 公尺。1 小時有幾秒？`,['3600 秒','60 秒','1000 秒'],'露米娜老師：60 分鐘，每分鐘 60 秒，60 × 60。'),st('秒速是？',[`${h*1000} ÷ 3600`,`${h*1000} × 3600`,`${h} ÷ 60`],'露米娜老師：每小時走的，平均分給 3600 秒。')],
+   ans:fix(hs),unit:'公尺',why:`${h*1000} ÷ 3600 ＝ ${fix(hs)}，${hs>s?'夜璃':'星夏'}比較快`};}),
+  mk('p','最終任務噗！列車的時速是 90 公里，要去 120 公里外的城市。題目問「幾分鐘」，所以先把時速換成分速：90 ÷ 60 ＝ 1.5 公里，再用 距離 ÷ 速率 噗！',()=>{const [v,d]=pick([[90,120],[90,60],[60,45],[120,100]]);const vm=v/60;return {t:`最終場的城市在 ${d} 公里外，魔法列車的時速是 ${v} 公里。要幾分鐘才會到？`,pic:routePic([{n:'最終場',lab:`${d} 公里・時速 ${v} 公里`,w:190,c:'#e8590c'}]),
+   steps:[st('時速換成分速是？',[`${v} ÷ 60 ＝ ${vm} 公里`,`${v} × 60`,`${v} ÷ 1000`],'噗噗：每小時走的 ÷ 60，就是每分鐘走的噗！'),st('要幾分鐘？',[`${d} ÷ ${vm}`,`${d} × ${vm}`,`${vm} ÷ ${d}`],'噗噗：時間 ＝ 距離 ÷ 速率噗！')],
+   ans:fix(d/vm),unit:'分鐘',why:`${v} ÷ 60 ＝ ${vm}，${d} ÷ ${vm} ＝ ${fix(d/vm)}`};})],
+ between:[
+  [{bg:'city',c:[['h','happy','',30],['p','happy','',74]],b:[['h','第一站到了！'],['p','舞台上的光束飛行器好酷噗！']]}],
+  [{bg:'city',c:[['l','calm','',50]],b:[['l','下一站要搭魔法列車。時刻表上只寫了時速。']]}],
+  [{bg:'sky',c:[['r','smile','',62],['h','happy','fist',24]],b:[['r','最後一次比賽吧，比誰的飛行器快。'],['h','好！']]}],
+  [{bg:'night',c:[['h','worry','',30],['l','smile','staff',72]],b:[['h','最終場⋯⋯趕得上嗎？'],['l','妳已經學會所有的咒語了。']]}]],
+ end:[{bg:'stage',fx:'sparkle',c:[['h','laugh','fist',30],['r','happy','',72]],b:[['h','大家，謝謝你們！'],['r','我們是最強的偶像魔導團！']]},
+  {bg:'stage',fx:'sparkle',c:[['l','smile','staff',30],['p','happy','',74]],b:[['l','妳已經是真正的偶像魔導師了。'],['p','噗噗好感動噗！']]},
+  {bg:'room',cap:'全劇終',c:[['h','happy','',50]],b:[['h','回到練習室了⋯⋯明天的月考，我一點都不怕了！']]}]};
+const ALL_EP={1:EP1,2:EP2,3:EP3,4:EP4,5:EP5,6:EP6,7:EP7,8:EP8};
+
 /* ===== 存檔 ===== */
 const KEY='mathstar6-save';
 let S;try{S=JSON.parse(localStorage.getItem(KEY))||{};}catch(e){S={};}
-S=Object.assign({wel:false,done:{},stars:{},cards:{},ok:0,tot:0},S);
+S=Object.assign({wel:false,done:{},stars:{},cards:{},ok:0,tot:0,xp:0,look:{hair:'lav',outfit:'trainee',circle:'basic'}},S);
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const $=s=>document.querySelector(s);
 const app=()=>$('#app');
@@ -295,6 +705,36 @@ const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[
 let AC;function tone(fs,d=.12,type='triangle',v=.08){try{if(navigator.audioSession)navigator.audioSession.type='playback';AC=AC||new(window.AudioContext||window.webkitAudioContext)();const t0=AC.currentTime;fs.forEach((f,i)=>{const o=AC.createOscillator(),g=AC.createGain();o.type=type;o.frequency.value=f;g.gain.setValueAtTime(v,t0+i*d);g.gain.exponentialRampToValueAtTime(.001,t0+i*d+d*1.6);o.connect(g).connect(AC.destination);o.start(t0+i*d);o.stop(t0+i*d+d*1.7)})}catch(e){}}
 const SND={ok:()=>tone([660,880,1175]),no:()=>tone([300,220],.14,'sine'),tap:()=>tone([520],.06,'sine',.05),win:()=>tone([523,659,784,1046,1318],.11)};
 
+/* ===== 等級與獎勵 ===== */
+const LVS=[{xp:0,t:'見習練習生',u:[]},{xp:150,t:'練習生',u:[['outfit','stage'],['circle','flower']]},{xp:400,t:'舞台新人',u:[['hair','pink'],['circle','moon']]},
+ {xp:700,t:'新星偶像',u:[['outfit','sakura'],['circle','snow']]},{xp:1050,t:'人氣偶像',u:[['outfit','sailor'],['hair','mint'],['hair','sky']]},
+ {xp:1450,t:'魔導偶像',u:[['outfit','mage'],['circle','heart']]},{xp:1900,t:'王牌偶像',u:[['outfit','meteor'],['hair','gold'],['circle','sun']]},
+ {xp:2400,t:'偶像魔導師',u:[['outfit','queen'],['hair','silver'],['circle','galaxy']]},{xp:3000,t:'傳說偶像魔導師',u:[['outfit','rainbow'],['circle','rainbow']]}];
+const lvOf=x=>{let l=0;LVS.forEach((L,i)=>{if(x>=L.xp)l=i});return l;};
+const DEF_ITEMS={outfit:['trainee'],hair:['lav'],circle:['basic']};
+function unlockLv(kind,id){if(DEF_ITEMS[kind].includes(id))return 0;const i=LVS.findIndex(L=>L.u.some(([k,x])=>k===kind&&x===id));return i;}
+const owned=(kind,id)=>lvOf(S.xp)>=unlockLv(kind,id);
+const ITEMN={outfit:k=>OUTFITS[k].n,hair:k=>HAIRS[k].n+'頭髮',circle:k=>CIRCLES[k].n};
+function lvBar(){const l=lvOf(S.xp),cur=LVS[l],nx=LVS[l+1];const pct=nx?Math.round((S.xp-cur.xp)/(nx.xp-cur.xp)*100):100;
+ return `<div class="lvbar"><b>Lv.${l+1}</b><span>${cur.t}</span><div class="xpb"><i style="width:${pct}%"></i></div><small>${nx?`${S.xp} / ${nx.xp}`:'最高等級'}</small></div>`;}
+function gainXP(n){const before=lvOf(S.xp);S.xp+=n;save();toast(`+${n} 經驗值`);const after=lvOf(S.xp);if(after>before)setTimeout(()=>lvUp(after),700);}
+function toast(t){const d=document.createElement('div');d.className='toast';d.textContent=t;document.body.appendChild(d);setTimeout(()=>d.remove(),1500);}
+function lvUp(l){SND.win();const L=LVS[l];const ov=document.createElement('div');ov.className='ov';
+ ov.innerHTML=`<div class="lvbox"><div class="lvh">等級提升！</div><div class="lvbig">Lv.${l+1}</div><h2>${L.t}</h2>
+ <div class="lvav"><svg class="lvc" viewBox="-60 -60 120 120">${circleArt(S.look.circle)}</svg><div class="lvh2">${hoshika('laugh','fist')}</div></div>
+ <p>解鎖了新的造型：</p><div class="newi">${L.u.map(([k,id])=>`<span>${ITEMN[k](id)}</span>`).join('')}</div>
+ <div class="nav"><button class="go w" onclick="this.closest('.ov').remove()">繼續</button><button class="go" onclick="this.closest('.ov').remove();wardrobe(true)">去更衣室</button></div></div>`;document.body.appendChild(ov);}
+/* ===== 更衣室 ===== */
+let WT='outfit',WBACK=null;
+function wardrobe(fromLv){if(fromLv&&!WBACK)WBACK=document.getElementById('app').innerHTML;else if(!fromLv)WBACK=null;drawWard();}
+function drawWard(){const L=S.look,lists={outfit:Object.keys(OUTFITS),hair:Object.keys(HAIRS),circle:Object.keys(CIRCLES)};
+ app().innerHTML=`<div class="top"><button class="go w sm" onclick="wardClose()">◀ ${WBACK?'回到冒險':'回去'}</button><b>更衣室</b><span></span></div>
+ ${lvBar()}
+ <div class="stagev"><svg class="spinc" viewBox="-60 -60 120 120">${circleArt(L.circle)}</svg><div class="sv2">${hoshika('happy')}</div></div>
+ <div class="wtabs">${[['outfit','服裝'],['hair','髮色'],['circle','魔法陣']].map(([k,n])=>`<button class="${WT===k?'on':''}" onclick="WT='${k}';drawWard()">${n}</button>`).join('')}</div>
+ <div class="witems">${lists[WT].map(id=>{const ok=owned(WT,id),on=L[WT]===id;const pic=WT==='circle'?`<svg viewBox="-62 -62 124 124">${circleArt(id)}</svg>`:WT==='hair'?`<i class="hsw" style="background:linear-gradient(${HAIRS[id].c},${HAIRS[id].d})"></i>`:`<i class="osw" style="background:${OUTFITS[id].rainbow?'linear-gradient(90deg,#ff9fb8,#ffe08a,#a8ecd0,#b9a2ff)':OUTFITS[id].jk}"><em style="background:${OUTFITS[id].rb}"></em></i>`;
+  return `<button class="wi ${on?'on':''} ${ok?'':'lk'}" ${ok?`onclick="S.look.${WT}='${id}';save();SND.tap();drawWard()"`:''}>${pic}<b>${ITEMN[WT](id).replace('頭髮','')}</b><small>${ok?(on?'穿著中':'點我換上'):`Lv.${unlockLv(WT,id)+1} 解鎖`}</small></button>`;}).join('')}</div>`;}
+function wardClose(){if(WBACK){app().innerHTML=WBACK;WBACK=null;scrollTo(0,0);}else home();}
 /* ===== 開門頁 ===== */
 function welcome(){app().innerHTML=`<div class="wel">
  <div class="logo"><small>魔法數學漫畫</small><h1>星光魔導偶像團</h1><p>康軒六上・圓周長｜圓面積｜速率</p></div>
@@ -304,16 +744,16 @@ function welcome(){app().innerHTML=`<div class="wel">
 /* ===== 章節選單 ===== */
 function home(){if(!S.wel)return welcome();
  app().innerHTML=`<div class="top"><b>星光魔導偶像團</b><span class="st">★ ${Object.values(S.stars).reduce((a,b)=>a+b,0)}</span></div>
- <div class="hero"><div class="hh">${hoshika(S.done[1]?'happy':'smile')}</div><div><h2>冒險章節</h2><p>每一話看完漫畫、學會咒語，再完成任務就能過關！</p></div></div>
- <div class="eps">${EPISODES.map(E=>{const op=E.n===1,dn=S.done[E.n];return `<button class="ep ${op?'':'lock'} ${dn?'dn':''}" ${op?`onclick="startEp(${E.n})"`:''}><span class="no">第${E.n}話</span><b>${E.t}</b><small>${E.u}・${E.s}</small>${dn?`<i>${'★'.repeat(S.stars[E.n]||0)}</i>`:op?'<i class="new">NEW</i>':'<i class="soon">製作中</i>'}</button>`}).join('')}</div>
+ <div class="hero"><div class="hh"><svg class="spinc" viewBox="-60 -60 120 120">${circleArt(S.look.circle)}</svg><div class="hh2">${hoshika('happy')}</div></div><div style="flex:1">${lvBar()}<button class="go sm wardb" onclick="wardrobe()">更衣室</button><p>建議照順序玩；學校教到哪裡，也可以直接點那一話。</p></div></div>
+ <div class="eps">${EPISODES.map(E=>{const op=!!ALL_EP[E.n],dn=S.done[E.n];return `<button class="ep ${op?'':'lock'} ${dn?'dn':''}" ${op?`onclick="startEp(${E.n})"`:''}><span class="no">第${E.n}話</span><b>${E.t}</b><small>${E.u}・${E.s}</small>${dn?`<i>${'★'.repeat(S.stars[E.n]||0)}</i>`:op?(E.n===1||S.done[E.n-1]?'<i class="new">下一話</i>':''):'<i class="soon">製作中</i>'}</button>`}).join('')}</div>
  <div class="row2"><button class="go w" onclick="cardBook()">咒語手冊</button><button class="go w" onclick="parent_()">給家長</button></div>`;}
 /* ===== 一話的流程 ===== */
 let EP,STEP,SEQ;
-function startEp(n){EP=EP1;const pickM=EP.slots.map(g=>pick(g));
- SEQ=[['comic',EP.open],['lab'],['comic',EP.mid],['card'],['mission',pickM[0],0],['comic',[EP.between[0]]],['mission',pickM[1],1],['comic',[EP.between[1]]],['mission',pickM[2],2],['comic',EP.end],['finish']];STEP=0;EP.score={first:0,n:0};runStep();}
+function startEp(n){EP=ALL_EP[n];const NM=EP.missions.length;
+ SEQ=[['comic',EP.open],['lab'],['comic',EP.mid],['card']];EP.missions.forEach((m,i)=>{SEQ.push(['mission',i,i]);if(EP.between[i])SEQ.push(['comic',EP.between[i]])});SEQ.push(['comic',EP.end],['finish']);STEP=0;EP.score={first:0,n:0};runStep();}
 function runStep(){scrollTo(0,0);const s=SEQ[STEP];if(!s)return home();
  const prog=`<div class="prog"><i style="width:${STEP/(SEQ.length-1)*100}%"></i></div>`;
- if(s[0]==='comic')comic(s[1],0,prog);else if(s[0]==='lab')lab(prog);else if(s[0]==='card')card(prog);else if(s[0]==='mission')mission(s[1],prog,s[2]);else finish();}
+ if(s[0]==='comic')comic(s[1],0,prog);else if(s[0]==='lab'){if(EP.lab.opts)glab(prog);else lab(prog);}else if(s[0]==='card')card(prog);else if(s[0]==='mission')mission(s[1],prog,s[2]);else finish();}
 function next(){STEP++;runStep();}
 /* ===== 漫畫 ===== */
 function panelHTML(P){
@@ -342,48 +782,59 @@ function drawLab(){const L=EP.lab,ds=L.ds,scale=28;const all=ds.every(d=>LAB.don
 function roll(d){if(LAB.busy||LAB.done[d])return;LAB.busy=1;SND.tap();const scale=28,r=Math.min(d*scale/2,52),len=d*3.14*scale,g=$('#rl');const t0=performance.now(),T=1800;
  const step=t=>{const k=Math.min(1,(t-t0)/T),x=10+len*k,ang=k*360;g.innerHTML=`<path d="M10 64H${x}" stroke="#ff5c8a" stroke-width="5"/><g transform="translate(${x} ${64-r}) rotate(${ang})"><circle r="${r}" fill="#efe9ff" stroke="#7c5cff" stroke-width="2.4"/><path d="M0 0V${r}" stroke="#ff5c8a" stroke-width="3"/><circle r="3" fill="#7c5cff"/></g>`;
   if(k<1)requestAnimationFrame(step);else{LAB.done[d]=1;LAB.busy=0;tone([660,880]);setTimeout(drawLab,400)}};requestAnimationFrame(step);}
-function labAns(b,ok){if(ok){SND.ok();b.classList.add('ok');document.querySelectorAll('.ask .opt').forEach(x=>x.disabled=true);$('#labfb').innerHTML=`<p class="good">答對了！每個圓繞一圈，都是直徑的 3.14 倍左右。</p><button class="go" onclick="next()">繼續 ▶</button>`}else{SND.no();b.classList.add('no');b.disabled=true}}
+function labAns(b,ok){if(ok){SND.ok();gainXP(20);b.classList.add('ok');document.querySelectorAll('.ask .opt').forEach(x=>x.disabled=true);$('#labfb').innerHTML=`<p class="good">答對了！每個圓繞一圈，都是直徑的 3.14 倍左右。</p><button class="go" onclick="next()">繼續 ▶</button>`}else{SND.no();b.classList.add('no');b.disabled=true}}
+/* 通用實驗室（第2話以後） */
+let GL;
+function glab(prog){GL={prog,seen:{},cur:null};drawGL();}
+function drawGL(){const L=EP.lab,all=L.opts.every(o=>GL.seen[o.k]);
+ app().innerHTML=`${GL.prog}<div class="card2"><h2>${L.title}</h2><p>${L.intro}</p>
+ <div class="gopts">${L.opts.map(o=>`<button class="gob ${GL.cur==o.k?'on':''} ${GL.seen[o.k]?'dn':''}" onclick="glPick('${o.k}')">${o.l}</button>`).join('')}</div>
+ <div class="gview">${GL.cur!==null?`<div class="gpic">${L.draw(isNaN(GL.cur)?GL.cur:+GL.cur)}</div><p class="gnote">${L.note(isNaN(GL.cur)?GL.cur:+GL.cur)}</p>`:'<p class="center2">點上面的按鈕試試看！</p>'}</div>
+ ${all?`<div class="ask"><b>噗噗問：</b>${L.ask.q}<div class="opts">${shuffleIdx(L.ask.o.length,EP.id).map(i=>`<button class="opt" onclick="glAns(this,${i===L.ask.a})">${L.ask.o[i]}</button>`).join('')}</div><div id="labfb"></div></div>`:`<p class="small">每一個都點點看（${Object.keys(GL.seen).length} / ${L.opts.length}）</p>`}</div>`;}
+function glPick(k){SND.tap();GL.cur=k;GL.seen[k]=1;drawGL();}
+function glAns(b,ok){if(ok){SND.ok();gainXP(20);b.classList.add('ok');document.querySelectorAll('.ask .opt').forEach(x=>x.disabled=true);$('#labfb').innerHTML=`<p class="good">${EP.lab.ask.good}</p><button class="go" onclick="next()">繼續 ▶</button>`}else{SND.no();b.classList.add('no');b.disabled=true}}
 /* ===== 咒語卡 ===== */
 function card(prog){S.cards[EP.id]=1;save();app().innerHTML=`${prog}<div class="spell"><div class="sp-h">✦ 新咒語 ✦</div><h2>${EP.card.title}</h2><ol>${EP.card.lines.map(l=>`<li>${l}</li>`).join('')}</ol><div class="sp-f">${pupu('happy')}<p>做任務的時候，照著咒語的順序想，就不會亂猜了噗！</p></div></div><div class="nav"><button class="go" onclick="next()">開始任務 ▶</button></div>`;}
 /* ===== 任務（鷹架：前兩題逐步、後面只給提示，答對再做孿生題） ===== */
 let M;
-function mission(i,prog,no){const Md=EP.missions[i];M={i,no,prog,phase:'main',q:Md.gen(),k:0,first:true,hintUsed:false,scaff:no===0};drawM();}
+function mission(i,prog,no){const Md=EP.missions[i];M={i,no,prog,phase:'main',q:Md.gen(),k:0,first:true,hintUsed:false,scaff:no<2};drawM();}
 function drawM(){const Md=EP.missions[M.i],q=M.q,twin=M.phase==='twin';
  const stepsHTML=(!twin&&M.scaff)?q.steps.map((s,j)=>j<M.k?`<div class="stp dn"><b>${j+1}. ${s.q}</b><span>${s.o[s.a]}</span></div>`:j===M.k?`<div class="stp on"><b>${j+1}. ${s.q}</b><div class="opts">${shuffleIdx(s.o.length,M.i*7+j).map(o=>`<button class="opt" onclick="stepAns(this,${o===s.a})">${s.o[o]}</button>`).join('')}</div><div class="sh" id="sh"></div></div>`:'').join(''):'';
  const ready=twin||!M.scaff||M.k>=q.steps.length;
- app().innerHTML=`${M.prog}<div class="mhead"><div class="mav">${CH[twin?'p':Md.who](twin?'smile':'smile')}</div><div class="mb">${twin?'剛剛有點卡住，再練一題數字不一樣的，這次靠自己噗！':esc(Md.say)}</div></div>
- <div class="card2 mq"><div class="mt">任務 ${M.no+1} / 3${twin?'・再練一題':''}</div><p class="qq">${esc(q.t)}</p><div class="qpic">${q.pic}</div>
+ app().innerHTML=`${M.prog}<div class="mhead"><div class="mav">${CH[twin?'p':Md.who](twin?'smile':'smile')}</div><div class="mb">${twin?'剛剛有點卡住，再練一題數字不一樣的，這次靠自己噗！':`<em>${CHN[Md.who]}</em>${esc(Md.teach)}`}</div></div>
+ <div class="card2 mq"><div class="mt">任務 ${M.no+1} / ${EP.missions.length}${twin?'・再練一題':''}</div><p class="qq">${esc(q.t)}</p><div class="qpic">${q.pic}</div>
  ${stepsHTML}
  ${ready?`<div class="ansbox"><div class="ain"><span id="aval">${M.inp||''}</span><em>${q.unit}</em></div>${keypad()}<div class="arow">${(!M.scaff||twin)&&!M.hintOpen?`<button class="go w sm" onclick="hint()">需要提示</button>`:''}<button class="go" onclick="submitA()">確定</button></div><div id="hintbox">${M.hintOpen?hintHTML():''}</div><div id="afb"></div></div>`:''}</div>`;}
 function shuffleIdx(n,seed){const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){seed=(seed*9301+49297)%233280;const j=seed%(i+1);[a[i],a[j]]=[a[j],a[i]]}return a;}
-function stepAns(b,ok){if(ok){SND.tap();M.k++;drawM()}else{SND.no();b.classList.add('no');b.disabled=true;M.first=false;const s=M.q.steps[M.k];$('#sh').innerHTML=`<p class="hint">提示：${s.h}</p>`}}
+function stepAns(b,ok){if(ok){SND.tap();M.k++;drawM()}else{SND.no();b.classList.add('no');b.disabled=true;M.first=false;const s=M.q.steps[M.k];$('#sh').innerHTML=`<p class="hint">${s.h.replace(/^(.+?)：/,'<b>$1：</b>')}</p>`}}
 function keypad(){return `<div class="kp">${['7','8','9','4','5','6','1','2','3','.','0','⌫'].map(k=>`<button onclick="kp('${k}')">${k}</button>`).join('')}</div>`;}
 function kp(k){SND.tap();M.inp=M.inp||'';if(k==='⌫')M.inp=M.inp.slice(0,-1);else if(M.inp.length<9&&!(k==='.'&&M.inp.includes('.')))M.inp+=k;$('#aval').textContent=M.inp;}
-function hintHTML(){return `<div class="hint">${M.q.steps.map((s,j)=>`${j+1}. ${s.q} → <b>${s.o[s.a]}</b>`).join('<br>')}</div>`;}
+function hintHTML(){return `<div class="hint">${M.q.steps.map((s,j)=>`<div class="hs">${j+1}. ${s.q} → <b>${s.o[s.a]}</b><br><small>${s.h}</small></div>`).join('')}</div>`;}
 function hint(){M.hintOpen=true;M.hintUsed=true;SND.tap();drawM();}
 function submitA(){const v=parseFloat(M.inp);if(isNaN(v))return;const q=M.q;S.tot++;
  if(Math.abs(v-q.ans)<0.006){S.ok++;save();SND.ok();
-  if(M.phase==='main'){const clean=M.first&&!M.hintUsed;if(clean)EP.score.first++;EP.score.n++;
+  if(M.phase==='main'){const clean=M.first&&!M.hintUsed;if(clean)EP.score.first++;EP.score.n++;gainXP(clean?30:15);
    $('#afb').innerHTML=clean?`<p class="good">一次就答對！${q.why} ${q.unit}</p><button class="go" onclick="next()">繼續 ▶</button>`:`<p class="good">答對了！${q.why} ${q.unit}</p><button class="go" onclick="toTwin()">再練一題 ▶</button>`;}
-  else $('#afb').innerHTML=`<p class="good">完全自己解開了！${q.why} ${q.unit}</p><button class="go" onclick="next()">繼續 ▶</button>`;
+  else{gainXP(10);}if(M.phase!=='main')$('#afb').innerHTML=`<p class="good">完全自己解開了！${q.why} ${q.unit}</p><button class="go" onclick="next()">繼續 ▶</button>`;
   document.querySelectorAll('.kp button,.arow button').forEach(x=>x.disabled=true);}
  else{save();SND.no();M.first=false;M.wrong=(M.wrong||0)+1;
   $('#afb').innerHTML=M.wrong>=2?`<p class="bad">再對照一次咒語：${q.why}，答案是 ${q.ans} ${q.unit}。把它輸入看看！</p>`:`<p class="bad">還差一點！${!M.hintOpen?'可以按「需要提示」，或':''}再檢查一次：給的是半徑還是直徑？</p>`;}
 }
 function toTwin(){M.phase='twin';M.q=EP.missions[M.i].gen();M.inp='';M.hintOpen=false;M.wrong=0;M.first=true;drawM();scrollTo(0,0);}
 /* ===== 完成 ===== */
-function finish(){const sc=EP.score;const st=sc.first>=3?3:sc.first>=2?2:1;S.done[EP.id]=1;S.stars[EP.id]=Math.max(S.stars[EP.id]||0,st);save();SND.win();
- app().innerHTML=`<div class="fin"><h2>第 ${EP.id} 話　過關！</h2><div class="bigst">${[0,1,2].map(i=>`<span class="${i<st?'on':''}">★</span>`).join('')}</div><div class="fc">${hoshika('laugh','fist')}</div>
- <p>不用提示、一次就答對的任務：${sc.first} / 3</p><p class="small">${st===3?'太厲害了，已經是魔導師的程度了！':st===2?'很棒！再玩一次，試著不看提示答對。':'學會咒語了！再挑戰一次，星星會更多。'}<br>再玩一次會遇到不同的任務喔！</p>
- <div class="nav"><button class="go w" onclick="startEp(${EP.id})">再玩一次</button><button class="go" onclick="home()">回章節</button></div></div>`;}
+function finish(){const sc=EP.score;const firstClear=!S.done[EP.id];const NM=EP.missions.length;const st=sc.first>=NM-1?3:sc.first>=Math.ceil(NM/2)?2:1;const prevSt=S.stars[EP.id]||0;S.done[EP.id]=1;S.stars[EP.id]=Math.max(prevSt,st);save();SND.win();const bonus=firstClear?100+st*30:40+Math.max(0,st-prevSt)*30;setTimeout(()=>gainXP(bonus),600);
+ app().innerHTML=`<div class="fin"><h2>第 ${EP.id} 話　過關！</h2><div class="bigst">${[0,1,2].map(i=>`<span class="${i<st?'on':''}">★</span>`).join('')}</div><div class="fc"><svg class="spinc" viewBox="-60 -60 120 120">${circleArt(S.look.circle)}</svg><div class="hh2">${hoshika('laugh','fist')}</div></div><p class="xpg">過關獎勵：${firstClear?100+st*30:'40'} 經驗值</p>
+ <p>不用提示、一次就答對的任務：${sc.first} / ${EP.missions.length}</p><p class="small">${st===3?'太厲害了，已經是魔導師的程度了！':st===2?'很棒！再玩一次，試著不看提示答對。':'學會咒語了！再挑戰一次，星星會更多。'}<br>再玩一次，題目的數字會換過喔！</p>
+ <div class="nav"><button class="go w" onclick="startEp(${EP.id})">再玩一次</button>${ALL_EP[EP.id+1]?`<button class="go" onclick="startEp(${EP.id+1})">下一話 ▶</button>`:''}<button class="go w" onclick="home()">回章節</button></div></div>`;}
 /* ===== 咒語手冊、家長 ===== */
-function cardBook(){app().innerHTML=`<div class="top"><button class="go w sm" onclick="home()">◀ 回去</button><b>咒語手冊</b><span></span></div>${S.cards[1]?`<div class="spell"><h2>${EP1.card.title}</h2><ol>${EP1.card.lines.map(l=>`<li>${l}</li>`).join('')}</ol></div>`:'<p class="center">看完第一話的漫畫，就會得到第一張咒語卡！</p>'}`;}
+function cardBook(){const got=Object.keys(ALL_EP).filter(n=>S.cards[n]);app().innerHTML=`<div class="top"><button class="go w sm" onclick="home()">◀ 回去</button><b>咒語手冊 ${got.length}/8</b><span></span></div>${got.length?got.map(n=>`<div class="spell sm"><h2>${ALL_EP[n].card.title}</h2><ol>${ALL_EP[n].card.lines.map(l=>`<li>${l}</li>`).join('')}</ol></div>`).join(''):'<p class="center">看完第一話的漫畫，就會得到第一張咒語卡！</p>'}`;}
 function parent_(){app().innerHTML=`<div class="top"><button class="go w sm" onclick="home()">◀ 回去</button><b>給家長</b><span></span></div><div class="card2 pt">
  <p><b>設計想法</b>：孩子會猜題，通常是不知道「第一步」要做什麼。每一話先用漫畫和動手實驗理解概念，再把解題第一步變成「咒語」。</p>
- <p><b>每一話只有 3 個任務，題型都不一樣</b>：第 1 題一步一步問（給的是半徑還是直徑？要用乘還是除？），後面 2 題只在需要時給提示。如果用了提示或答錯，答對後會再練一題換過數字的同類題；一次就答對就直接往下走。每次重玩會抽到不同的任務。</p>
+ <p><b>每一話 5 個任務、5 種題型</b>，任務之間穿插漫畫劇情。每題開始前，角色會先用白話說明這題的重點；前兩題一步一步問（給的是半徑還是直徑？要用乘還是除？），後面的任務需要時才看提示。如果用了提示或答錯，答對後會再練一題換過數字的同類題；一次就答對就直接往下走。</p>
+ <p><b>獎勵機制</b>：答對題目、完成實驗室、過關都會得到經驗值。等級從「見習練習生」一路升到「傳說偶像魔導師」（共 9 級），每升一級會解鎖新的服裝、髮色或魔法陣，可以到「更衣室」換上，換好的造型也會出現在漫畫裡。一次就答對的經驗值比較多；八話全部三星大約到 Lv.8，最後一級需要再挑戰幾話拿滿星星。</p>
  <p><b>陪孩子玩的時候</b>：可以請孩子先說出「我打算怎麼算」，再按答案。答錯時問「你剛剛是怎麼想的？」比直接說答案更有效。</p>
  <p>累計答題：${S.tot} 題，答對 ${S.ok} 題。</p>
- <p class="small">目前完成第一話（康軒六上第6單元：圓周率、圓周長）。之後的章節：扇形周長、圓面積、扇形面積與塗色面積、繩子範圍、速率。</p>
+ <p class="small">共八話，對應康軒六上：第 1～2 話是第 6 單元（圓周長、扇形周長），第 3～5 話是第 7 單元（圓面積、扇形面積、塗色面積、繩子範圍），第 6～8 話是第 8 單元（速率）。</p>
  <button class="go w sm" onclick="if(confirm('確定要清除進度嗎？')){localStorage.removeItem(KEY);location.reload()}">清除進度</button></div>`;}
 home();
 
